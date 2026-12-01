@@ -1,0 +1,32 @@
+/* Exported Rich Text & Table Data */
+(function() {
+  window.RENDER_PAYLOAD = {
+    cau_id: "b01p03-d05-007",
+    editorHtml: "<div style=\"margin-bottom: 12px; line-height: 1.5\">\n        <p>\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Nguyên Văn:</span> [(b01p03-d05-007)]<br>\n          <span id=\"matrixTableWrapper\"><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_0\">[(wo3)(men)]</td><td id=\"m_audio_1\">[(fa3)(lun2)(da4)(fa3)]</td><td id=\"m_audio_2\">[(zhe4)(yi4)(fa3)(men2)]</td><td id=\"m_audio_3\">[(shi4)(an4)(zhao4)]</td><td id=\"m_audio_4\">[(yu3)(zhou4)(de)(zui4)(gao1)(biao1)(zhun3)]</td><td id=\"m_audio_5\"></td><td id=\"m_audio_6\"></td><td id=\"m_audio_7\">[(zhen1)(shan4)(ren3)]</td><td id=\"m_audio_8\">[(tong2)(xiu1)]</td><td id=\"m_audio_9\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_0\">(gủa mân)</td><td id=\"m_yueyin_1\">(fả luấn)(ta` fả)</td><td id=\"m_yueyin_2\">(trưa`)(y`)(fả mấn)</td><td id=\"m_yueyin_3\">(shi*`)(an` trao`)</td><td id=\"m_yueyin_4\">(ủy trâu`)(tơ)(zuây`)(cao-)(pi:ao- truẩn)</td><td id=\"m_yueyin_5\"></td><td id=\"m_yueyin_6\"></td><td id=\"m_yueyin_7\">(trân-)(shan`)(rẩn)</td><td id=\"m_yueyin_8\">(thúng xi:âu-)</td><td id=\"m_yueyin_9\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_0\">我們</td><td id=\"m_hanzi_1\">法輪大法</td><td id=\"m_hanzi_2\">這一法門</td><td id=\"m_hanzi_3\">是按照</td><td id=\"m_hanzi_4\">宇宙的<font color=\"#ec4899\">最高</font>標準</td><td id=\"m_hanzi_5\">--</td><td id=\"m_hanzi_6\"><br></td><td id=\"m_hanzi_7\">真、善、忍</td><td id=\"m_hanzi_8\">同修</td><td id=\"m_hanzi_9\">,</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_0\">wǒmen</td><td id=\"m_pinyin_1\">fǎlún dàfǎ</td><td id=\"m_pinyin_2\">zhè yì fǎmén</td><td id=\"m_pinyin_3\">shì ànzhào</td><td id=\"m_pinyin_4\">yǔzhòu de zuì gāo biāozhǔn</td><td id=\"m_pinyin_5\"></td><td id=\"m_pinyin_6\"></td><td id=\"m_pinyin_7\">zhēn shàn rěn</td><td id=\"m_pinyin_8\">tóngxiū</td><td id=\"m_pinyin_9\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_0\">chúng ta</td><td id=\"m_nghia_1\">Pháp Luân Đại Pháp</td><td id=\"m_nghia_2\">pháp môn này</td><td id=\"m_nghia_3\">là dựa theo</td><td id=\"m_nghia_4\">vũ trụ về <font color=\"#ec4899\">cao nhất </font>tiêu chuẩn</td><td id=\"m_nghia_5\"></td><td id=\"m_nghia_6\"></td><td id=\"m_nghia_7\">Chân, Thiện, Nhẫn</td><td id=\"m_nghia_8\">cùng tu</td><td id=\"m_nghia_9\"></td></tr></tbody></table><br><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_10\">[(wo3)(men)]</td><td id=\"m_audio_11\">[(lian4)(de)(gong1)]</td><td id=\"m_audio_12\">[(hen3)(da4)]</td><td id=\"m_audio_13\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_10\">(gủa mân)</td><td id=\"m_yueyin_11\">(li:en`)(tơ)(cung-)</td><td id=\"m_yueyin_12\">(hẩn)(ta`)</td><td id=\"m_yueyin_13\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_10\">我們</td><td id=\"m_hanzi_11\">煉的功</td><td id=\"m_hanzi_12\">很大</td><td id=\"m_hanzi_13\">。</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_10\">wǒmen</td><td id=\"m_pinyin_11\">liàn de gōng</td><td id=\"m_pinyin_12\">hěn dà</td><td id=\"m_pinyin_13\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_10\">chúng ta</td><td id=\"m_nghia_11\">luyện về công</td><td id=\"m_nghia_12\">rất lớn</td><td id=\"m_nghia_13\"></td></tr></tbody></table><br></span><span style=\"color: rgb(100, 116, 139); font-size: 10px; font-weight: bold;\">Tạm Dịch:</span></p><p><font color=\"#000000\"><b>chúng ta Pháp Luân Đại Pháp pháp môn này là dựa theo vũ trụ về cao nhất tiêu chuẩn -- Chân, Thiện, Nhẫn cùng tu,</b></font></p><p><font color=\"#000000\"><b>chúng ta luyện về công rất lớn.</b></font></p>\n        <p style=\"margin-top: 5px;\">\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Bản dịch trong sách:</span><br>\n          <span style=\"font-size: 16px; font-weight: bold; color: #000000;\">Pháp môn Pháp Luân Đại Pháp của chúng ta chiểu theo tiêu chuẩn tối cao của vũ trụ—Chân-Thiện-Nhẫn đồng tu—</span></p><p style=\"margin-top: 5px;\"><span style=\"font-size: 16px; font-weight: bold; color: #000000;\">[vậy nên] công chúng ta luyện rất to lớn.</span>\n        </p>\n      </div>",
+    tableData: [{"hanzi":"我們","audio":"[(wo3)(men)]","pinyin":"wǒmen","yueyin":"(gủa mân)","nghia":"chúng ta"},{"hanzi":"法輪大法","audio":"[(fa3)(lun2)(da4)(fa3)]","pinyin":"fǎlún dàfǎ","yueyin":"(fả luấn)(ta` fả)","nghia":"Pháp Luân Đại Pháp"},{"hanzi":"這一法門","audio":"[(zhe4)(yi4)(fa3)(men2)]","pinyin":"zhè yì fǎmén","yueyin":"(trưa`)(y`)(fả mấn)","nghia":"pháp môn này"},{"hanzi":"是按照","audio":"[(shi4)(an4)(zhao4)]","pinyin":"shì ànzhào","yueyin":"(shi*`)(an` trao`)","nghia":"là dựa theo"},{"hanzi":"宇宙的最高標準","audio":"[(yu3)(zhou4)(de)(zui4)(gao1)(biao1)(zhun3)]","pinyin":"yǔzhòu de zuì gāo biāozhǔn","yueyin":"(ủy trâu`)(tơ)(zuây`)(cao-)(pi:ao- truẩn)","nghia":"vũ trụ về cao nhất tiêu chuẩn"},{"hanzi":"真、善、忍","audio":"[(zhen1)(shan4)(ren3)]","pinyin":"zhēn shàn rěn","yueyin":"(trân-)(shan`)(rẩn)","nghia":"Chân, Thiện, Nhẫn"},{"hanzi":"同修","audio":"[(tong2)(xiu1)]","pinyin":"tóngxiū","yueyin":"(thúng xi:âu-)","nghia":"cùng tu"},{"hanzi":"我們","audio":"[(wo3)(men)]","pinyin":"wǒmen","yueyin":"(gủa mân)","nghia":"chúng ta"},{"hanzi":"煉的功","audio":"[(lian4)(de)(gong1)]","pinyin":"liàn de gōng","yueyin":"(li:en`)(tơ)(cung-)","nghia":"luyện về công"},{"hanzi":"很大","audio":"[(hen3)(da4)]","pinyin":"hěn dà","yueyin":"(hẩn)(ta`)","nghia":"rất lớn"}]
+  };
+
+  window.renderContent = function(targetEditorId, targetTableId) {
+    if (targetEditorId) {
+      var editorEl = document.getElementById(targetEditorId);
+      if (editorEl) editorEl.innerHTML = window.RENDER_PAYLOAD.editorHtml;
+    }
+    
+    if (targetTableId) {
+      var tableEl = document.getElementById(targetTableId);
+      if (tableEl) {
+        var html = '<table border="1" style="border-collapse: collapse; width: 100%;">';
+        html += '<thead><tr><th>Hanzi</th><th>Audio</th><th>Pinyin</th><th>Yueyin</th><th>Nghĩa</th></tr></thead><tbody>';
+        window.RENDER_PAYLOAD.tableData.forEach(function(item) {
+          html += '<tr><td>' + item.hanzi + '</td><td>' + item.audio + '</td><td>' + item.pinyin + '</td><td>' + item.yueyin + '</td><td>' + item.nghia + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        tableEl.innerHTML = html;
+      }
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", function() {
+    window.renderContent("rendered-editor", "rendered-table");
+  });
+})();
