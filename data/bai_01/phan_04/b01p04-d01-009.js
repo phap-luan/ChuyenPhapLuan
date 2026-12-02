@@ -1,0 +1,32 @@
+/* Exported Rich Text & Table Data */
+(function() {
+  window.RENDER_PAYLOAD = {
+    cau_id: "b01p04-d01-009",
+    editorHtml: "<div style=\"margin-bottom: 12px; line-height: 1.5\">\n        <p>\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Nguyên Văn:</span> [(b01p04-d01-009)]<br>\n          <span id=\"matrixTableWrapper\"><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_0\">[(zui4)(hou4)(jin4)(hua4)(dao4)]</td><td id=\"m_audio_1\">[(you3)(wen2)(hua4)]</td><td id=\"m_audio_2\"></td><td id=\"m_audio_3\">[(you3)(si1)(xiang3)(de)]</td><td id=\"m_audio_4\">[(xian4)(dai4)(ren2)(lei4)]</td><td id=\"m_audio_5\">[(lai2)(tui1)(suan4)]</td><td id=\"m_audio_6\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_0\">(zuây` hâu`)(chin` hoa`)(tao`)</td><td id=\"m_yueyin_1\">(yẩu)(guấn hoa`)</td><td id=\"m_yueyin_2\"></td><td id=\"m_yueyin_3\">(yẩu)(sư- xi:ảng)(tơ)</td><td id=\"m_yueyin_4\">(xi:en` tai`)(rấn lây`)</td><td id=\"m_yueyin_5\">(lái)(thuây- soan`)</td><td id=\"m_yueyin_6\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_0\">最後進化到</td><td id=\"m_hanzi_1\">有文化</td><td id=\"m_hanzi_2\">、</td><td id=\"m_hanzi_3\">有思想<font color=\"#3b82f6\">的</font></td><td id=\"m_hanzi_4\">現代人類</td><td id=\"m_hanzi_5\">來推算</td><td id=\"m_hanzi_6\">,</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_0\">zuìhòu jìnhuà dào</td><td id=\"m_pinyin_1\">yǒu wénhuà</td><td id=\"m_pinyin_2\"></td><td id=\"m_pinyin_3\">yǒu sīxiǎng de</td><td id=\"m_pinyin_4\">xiàndài rénlèi</td><td id=\"m_pinyin_5\">lái tuīsuàn</td><td id=\"m_pinyin_6\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_0\">cuối cùng tiến hóa đến</td><td id=\"m_nghia_1\">có văn hóa</td><td id=\"m_nghia_2\"></td><td id=\"m_nghia_3\">có tư tưởng (de)</td><td id=\"m_nghia_4\">hiện đại nhân loại</td><td id=\"m_nghia_5\">mà suy toán</td><td id=\"m_nghia_6\"></td></tr></tbody></table><br><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_7\">[(ren2)(lei4)]</td><td id=\"m_audio_8\">[(zhen1)(zheng4)(chu1)(xian4)(wen2)(ming2)]</td><td id=\"m_audio_9\">[(ye3)(mei2)(you3)(chao1)(guo4)]</td><td id=\"m_audio_10\">[(yi2)(wan4)(nian2)]</td><td id=\"m_audio_11\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_7\">(rấn lây`)</td><td id=\"m_yueyin_8\">(trân- trâng`)(tr'u- xi:en`)(guấn míng)</td><td id=\"m_yueyin_9\">(yể)(mấy yẩu)(tr'ao- cua`)</td><td id=\"m_yueyin_10\">(ý)(goan`)(ni:én)</td><td id=\"m_yueyin_11\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_7\">人類</td><td id=\"m_hanzi_8\">真正出現文明</td><td id=\"m_hanzi_9\">也沒有超過</td><td id=\"m_hanzi_10\">一萬年</td><td id=\"m_hanzi_11\">。</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_7\">rénlèi</td><td id=\"m_pinyin_8\">zhēnzhèng chūxiàn wénmíng</td><td id=\"m_pinyin_9\">yě méiyǒu chāoguò</td><td id=\"m_pinyin_10\">yí wàn nián</td><td id=\"m_pinyin_11\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_7\">nhân loại</td><td id=\"m_nghia_8\">chân chính xuất hiện văn minh</td><td id=\"m_nghia_9\">cũng chưa có vượt qua</td><td id=\"m_nghia_10\">một vạn năm</td><td id=\"m_nghia_11\"></td></tr></tbody></table><br></span><span style=\"color: rgb(100, 116, 139); font-size: 10px; font-weight: bold;\">Tạm Dịch:</span></p><p><font color=\"#000000\" style=\"font-weight: bold;\">cuối cùng tiến hóa đến có văn hóa, có tư tưởng </font><font color=\"#3b82f6\" style=\"\"><i style=\"\">(de)</i></font><font color=\"#000000\" style=\"font-weight: bold;\"> hiện đại nhân loại mà suy toán,</font></p><p><font color=\"#000000\"><b>nhân loại chân chính xuất hiện văn minh cũng chưa có vượt qua một vạn năm.</b></font></p>\n        <p style=\"margin-top: 5px;\">\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Bản dịch trong sách:</span><br>\n          <span style=\"font-size: 16px; font-weight: bold; color: #000000;\">cuối cùng tiến hoá thành nhân loại hiện đại có tư tưởng có văn hoá; từ đó mà suy ra rằng&nbsp;</span></p><p style=\"margin-top: 5px;\"><span style=\"font-size: 16px; font-weight: bold; color: #000000;\">nền văn minh nhân loại thực sự xuất hiện không thể quá 1 vạn năm.</span>\n        </p>\n      </div>",
+    tableData: [{"hanzi":"最後進化到","audio":"[(zui4)(hou4)(jin4)(hua4)(dao4)]","pinyin":"zuìhòu jìnhuà dào","yueyin":"(zuây` hâu`)(chin` hoa`)(tao`)","nghia":"cuối cùng tiến hóa đến"},{"hanzi":"有文化","audio":"[(you3)(wen2)(hua4)]","pinyin":"yǒu wénhuà","yueyin":"(yẩu)(guấn hoa`)","nghia":"có văn hóa"},{"hanzi":"有思想的","audio":"[(you3)(si1)(xiang3)(de)]","pinyin":"yǒu sīxiǎng de","yueyin":"(yẩu)(sư- xi:ảng)(tơ)","nghia":"có tư tưởng (de)"},{"hanzi":"現代人類","audio":"[(xian4)(dai4)(ren2)(lei4)]","pinyin":"xiàndài rénlèi","yueyin":"(xi:en` tai`)(rấn lây`)","nghia":"hiện đại nhân loại"},{"hanzi":"來推算","audio":"[(lai2)(tui1)(suan4)]","pinyin":"lái tuīsuàn","yueyin":"(lái)(thuây- soan`)","nghia":"mà suy toán"},{"hanzi":"人類","audio":"[(ren2)(lei4)]","pinyin":"rénlèi","yueyin":"(rấn lây`)","nghia":"nhân loại"},{"hanzi":"真正出現文明","audio":"[(zhen1)(zheng4)(chu1)(xian4)(wen2)(ming2)]","pinyin":"zhēnzhèng chūxiàn wénmíng","yueyin":"(trân- trâng`)(tr'u- xi:en`)(guấn míng)","nghia":"chân chính xuất hiện văn minh"},{"hanzi":"也沒有超過","audio":"[(ye3)(mei2)(you3)(chao1)(guo4)]","pinyin":"yě méiyǒu chāoguò","yueyin":"(yể)(mấy yẩu)(tr'ao- cua`)","nghia":"cũng chưa có vượt qua"},{"hanzi":"一萬年","audio":"[(yi2)(wan4)(nian2)]","pinyin":"yí wàn nián","yueyin":"(ý)(goan`)(ni:én)","nghia":"một vạn năm"}]
+  };
+
+  window.renderContent = function(targetEditorId, targetTableId) {
+    if (targetEditorId) {
+      var editorEl = document.getElementById(targetEditorId);
+      if (editorEl) editorEl.innerHTML = window.RENDER_PAYLOAD.editorHtml;
+    }
+    
+    if (targetTableId) {
+      var tableEl = document.getElementById(targetTableId);
+      if (tableEl) {
+        var html = '<table border="1" style="border-collapse: collapse; width: 100%;">';
+        html += '<thead><tr><th>Hanzi</th><th>Audio</th><th>Pinyin</th><th>Yueyin</th><th>Nghĩa</th></tr></thead><tbody>';
+        window.RENDER_PAYLOAD.tableData.forEach(function(item) {
+          html += '<tr><td>' + item.hanzi + '</td><td>' + item.audio + '</td><td>' + item.pinyin + '</td><td>' + item.yueyin + '</td><td>' + item.nghia + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        tableEl.innerHTML = html;
+      }
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", function() {
+    window.renderContent("rendered-editor", "rendered-table");
+  });
+})();
