@@ -154,6 +154,109 @@ window.CURRENT_PHAN_DATA = {
           "nghia": "xã hội chính là đang phát triển như thế, [và] nhận thức ban đầu không nhất định là tuyệt đối chính xác."
         }
       ]
+    },
+    {
+      "doan_so": 3,
+      "content": [
+        {
+          "cau_id": "b01p04-d03-001",
+          "hanzi": "  可能有許多人聽說過「史前文化」，也叫「史前文明」，我們就講那個史前文明。",
+          "pinyin": "kě néng yǒu xǔ duō rén tīng shuō guo shǐ qián wén huà yě jiào shǐ qián wén míng wǒ men jiù jiǎng nà ge shǐ qián wén míng",
+          "yueyin": "(khửa) (nấng) (yẩu) (xủy) (tua-) (rấn) (thing-) (shua-) (cua) (shỉ*) (ch'i:én) (guấn) (hoa`) (yể) (chi:ao`) (shỉ*) (ch'i:én) (guấn) (míng) (gủa) (mân) (chi:âu`) (chi:ảng) (na`) (cưa) (shỉ*) (ch'i:én) (guấn) (míng)",
+          "nghia": "Có thể nhiều người đã nghe nói đến “văn hoá tiền sử”, cũng gọi là “văn minh tiền sử”; chúng tôi giảng về [vấn đề] văn minh tiền sử đó."
+        },
+        {
+          "cau_id": "b01p04-d03-002",
+          "hanzi": "在地球上有亞洲、歐洲、南美、北美、大洋洲、非洲和南極洲，地質學家把它們統稱為「大陸板塊」。",
+          "pinyin": "zài dì qiú shàng yǒu yà zhōu ōu zhōu nán měi běi měi dà yáng zhōu fēi zhōu hé nán jí zhōu dì zhì xué jiā bǎ tā men tǒng chēng wéi dà lù bǎn kuài",
+          "yueyin": "(zai`) (ti`) (ch'i:ấu) (shang`) (yẩu) (ya`) (trâu-) (âu-) (trâu-) (nán) (mẩy) (pẩy) (mẩy) (ta`) (yáng) (trâu-) (fây-) (trâu-) (hứa) (nán) (chí) (trâu-) (ti`) (tri*`) (xuế) (chi:a-) (pả) (tha-) (mân) (thủng) (tr'âng-) (guấy) (ta`) (lu`) (pản) (khoai`)",
+          "nghia": "Trên Trái Đất có châu Á, châu Âu, Nam Mỹ, Bắc Mỹ, châu Đại Dương, châu Phi, và châu Nam Cực; những nhà Địa Chất học gọi chúng với tên chung là “bản khối đại lục”."
+        },
+        {
+          "cau_id": "b01p04-d03-003",
+          "hanzi": "大陸板塊形成到今天為止，已經有幾千萬年的歷史了。",
+          "pinyin": "dà lù bǎn kuài xíng chéng dào jīn tiān wéi zhǐ yǐ jīng yǒu jǐ qiān wàn nián de lì shǐ le",
+          "yueyin": "(ta`) (lu`) (pản) (khoai`) (xíng) (tr'ấng) (tao`) (chin-) (thi:en-) (guấy) (trỉ*) (ỷ) (ching-) (yẩu) (chỉ) (ch'i:en-) (goan`) (ni:én) (tơ) (li`) (shỉ*) (lơ)",
+          "nghia": "Các bản khối đại lục hình thành cho đến hôm nay, đã trải qua hàng chục triệu năm lịch sử."
+        },
+        {
+          "cau_id": "b01p04-d03-004",
+          "hanzi": "也就是說，有許多陸地是從海底升上來的，也有許多陸地沉積到海底去了，",
+          "pinyin": "yě jiù shì shuō yǒu xǔ duō lù dì shì cóng hǎi dǐ shēng shàng lái de yě yǒu xǔ duō lù dì chén jī dào hǎi dǐ qù le",
+          "yueyin": "(yể) (chi:âu`) (shi*`) (shua-) (yẩu) (xủy) (tua-) (lu`) (ti`) (shi*`) (s'úng) (hải) (tỉ) (shâng-) (shang`) (lái) (tơ) (yể) (yẩu) (xủy) (tua-) (lu`) (ti`) (tr'ấn) (chi-) (tao`) (hải) (tỉ) (ch'uy`) (lơ)",
+          "nghia": "Nên cũng nói, có rất nhiều lục địa từ đáy biển nổi lên, cũng có rất nhiều lục địa trầm xuống đáy biển;"
+        },
+        {
+          "cau_id": "b01p04-d03-005",
+          "hanzi": "穩定下來到今天這個狀態已有幾千萬年的歷史了。",
+          "pinyin": "wěn dìng xià lái dào jīn tiān zhè ge zhuàng tài yǐ yǒu jǐ qiān wàn nián de lì shǐ le",
+          "yueyin": "(guẩn) (ting`) (xi:a`) (lái) (tao`) (chin-) (thi:en-) (trưa`) (cưa) (troang`) (thai`) (ỷ) (yẩu) (chỉ) (ch'i:en-) (goan`) (ni:én) (tơ) (li`) (shỉ*) (lơ)",
+          "nghia": "ổn định ở trạng thái hiện nay đã qua lịch sử hàng chục triệu năm rồi."
+        },
+        {
+          "cau_id": "b01p04-d03-006",
+          "hanzi": "可是在許多大洋底下，卻發現了一些高大的古代建築，這些建築物雕塑的非常精美，",
+          "pinyin": "kě shì zài xǔ duō dà yáng dǐ xia què fā xiàn le yì xiē gāo dà de gǔ dài jiàn zhù zhè xiē jiàn zhù wù diāo sù de fēi cháng jīng měi",
+          "yueyin": "(khửa) (shi*`) (zai`) (xủy) (tua-) (ta`) (yáng) (tỉ) (xi:a) (ch'uê`) (fa-) (xi:en`) (lơ) (y`) (xi:ê-) (cao-) (ta`) (tơ) (củ) (tai`) (chi:en`) (tru`) (trưa`) (xi:ê-) (chi:en`) (tru`) (u`) (ti:ao-) (su`) (tơ) (fây-) (tr'áng) (ching-) (mẩy)",
+          "nghia": "Nhưng tại nhiều đáy biển, [người ta] đã phát hiện nhiều kiến trúc cổ đại to lớn; những kiến trúc này được chạm khắc tinh tế và đẹp phi thường;"
+        },
+        {
+          "cau_id": "b01p04-d03-007",
+          "hanzi": "不是我們現在人類的文化遺產，那麼，它肯定是沉積到海底之前建造的。",
+          "pinyin": "bú shì wǒ men xiàn zài rén lèi de wén huà yí chǎn nà me tā kěn dìng shì chén jī dào hǎi dǐ zhī qián jiàn zào de",
+          "yueyin": "(pú) (shi*`) (gủa) (mân) (xi:en`) (zai`) (rấn) (lây`) (tơ) (guấn) (hoa`) (ý) (tr'ản) (na`) (mơ) (tha-) (khẩn) (ting`) (shi*`) (tr'ấn) (chi-) (tao`) (hải) (tỉ) (tri*-) (ch'i:én) (chi:en`) (zao`) (tơ)",
+          "nghia": "[chúng] không phải là di sản của nền văn hoá nhân loại hiện nay, mà chúng khẳng định đã được kiến tạo từ trước khi bị trầm xuống đáy biển."
+        },
+        {
+          "cau_id": "b01p04-d03-008",
+          "hanzi": "那麼幾千萬年前是誰創造了這些文明呢？",
+          "pinyin": "nà me jǐ qiān wàn nián qián shì shéi chuàng zào le zhè xiē wén míng ne",
+          "yueyin": "(na`) (mơ) (chỉ) (ch'i:en-) (goan`) (ni:én) (ch'i:én) (shi*`) (shấy) (tr'oang`) (zao`) (lơ) (trưa`) (xi:ê-) (guấn) (míng) (nưa)",
+          "nghia": "Từ hàng chục triệu năm trước thì hỏi ai đã sáng tạo ra những nền văn minh ấy?"
+        },
+        {
+          "cau_id": "b01p04-d03-009",
+          "hanzi": "那時候，我們人類連猴子還不是，怎麼會創造出這麼高智慧的東西？",
+          "pinyin": "nà shí hou wǒ men rén lèi lián hóu zi hái bú shì zěn me huì chuàng zào chū zhè me gāo zhì huì de dōng xi",
+          "yueyin": "(na`) (shí*) (hâu) (gủa) (mân) (rấn) (lây`) (li:én) (hấu) (zư) (hái) (pú) (shi*`) (zẩn) (mơ) (huây`) (tr'oang`) (zao`) (tr'u-) (trưa`) (mơ) (cao-) (tri*`) (huây`) (tơ) (tung-) (xi)",
+          "nghia": "Lúc bấy giờ, nhân loại chúng ta còn chưa là khỉ, làm sao tạo dựng nổi những thứ trí tuệ cao như thế?"
+        },
+        {
+          "cau_id": "b01p04-d03-010",
+          "hanzi": "在世界上，考古學家發現了一種生物，叫「三葉蟲」，",
+          "pinyin": "zài shì jiè shàng kǎo gǔ xué jiā fā xiàn le yì zhǒng shēng wù jiào sān yè chóng",
+          "yueyin": "(zai`) (shi*`) (chi:ê`) (shang`) (khảo) (củ) (xuế) (chi:a-) (fa-) (xi:en`) (lơ) (y`) (trủng) (shâng-) (u`) (chi:ao`) (san-) (yê`) (tr'úng)",
+          "nghia": "Trên thế giới, các nhà khảo cổ học đã phát hiện một loài sinh vật, mang tên “bọ ba thuỳ”;"
+        },
+        {
+          "cau_id": "b01p04-d03-011",
+          "hanzi": "它是六億年到二億六千萬年前的產物，到二億六千萬年以後，這種生物就沒有了。",
+          "pinyin": "tā shì liù yì nián dào èr yì liù qiān wàn nián qián de chǎn wù dào èr yì liù qiān wàn nián yǐ hòu zhè zhǒng shēng wù jiù méi yǒu le",
+          "yueyin": "(tha-) (shi*`) (li:âu`) (y`) (ni:én) (tao`) (ơ`) (y`) (li:âu`) (ch'i:en-) (goan`) (ni:én) (ch'i:én) (tơ) (tr'ản) (u`) (tao`) (ơ`) (y`) (li:âu`) (ch'i:en-) (goan`) (ni:én) (ỷ) (hâu`) (trưa`) (trủng) (shâng-) (u`) (chi:âu`) (mấy) (yẩu) (lơ)",
+          "nghia": "nó là sinh vật có từ 600 triệu đến 260 triệu năm trước đây; còn trước đây 260 triệu năm cho đến nay nó không có nữa."
+        },
+        {
+          "cau_id": "b01p04-d03-012",
+          "hanzi": "一個美國科學家發現了一塊「三葉蟲」的化石，上面同時還有一個人的腳印，是穿著鞋踩上去的，清清楚楚印在上面。",
+          "pinyin": "yí gè měi guó kē xué jiā fā xiàn le yí kuài sān yè chóng de huà shí shàng miàn tóng shí hái yǒu yí gè rén de jiǎo yìn shì chuān zhe xié cǎi shàng qù de qīng qīng chǔ chǔ yìn zài shàng miàn",
+          "yueyin": "(ý) (cưa`) (mẩy) (cúa) (khưa-) (xuế) (chi:a-) (fa-) (xi:en`) (lơ) (ý) (khoai`) (san-) (yê`) (tr'úng) (tơ) (hoa`) (shí*) (shang`) (mi:en`) (thúng) (shí*) (hái) (yẩu) (ý) (cưa`) (rấn) (tơ) (chi:ảo) (yin`) (shi*`) (tr'oan-) (trơ) (xi:ế) (s'ải) (shang`) (ch'uy`) (tơ) (ch'ing-) (ch'ing-) (tr'ủ) (tr'ủ) (yin`) (zai`) (shang`) (mi:en`)",
+          "nghia": "Một khoa học gia của Mỹ đã phát hiện một khối hoá thạch bọ ba thuỳ; đồng thời trên mặt [khối hoá thạch] còn có dấu chân một người đang đi giày đạp lên, in rõ mồn một trên mặt [khối hoá thạch]."
+        },
+        {
+          "cau_id": "b01p04-d03-013",
+          "hanzi": "這不是在和歷史學家開玩笑嗎？",
+          "pinyin": "zhè bú shì zài hé lì shǐ xué jiā kāi wán xiào ma",
+          "yueyin": "(trưa`) (pú) (shi*`) (zai`) (hứa) (li`) (shỉ*) (xuế) (chi:a-) (khai-) (goán) (xi:ao`) (ma)",
+          "nghia": "Điều ấy chẳng phải là chế nhạo những nhà lịch sử học là gì?"
+        },
+        {
+          "cau_id": "b01p04-d03-014",
+          "hanzi": "按著達爾文的進化論，二億六千萬年前怎麼會有人呢？",
+          "pinyin": "àn zhe dá ěr wén de jìn huà lùn èr yì liù qiān wàn nián qián zěn me huì yǒu rén ne",
+          "yueyin": "(an`) (trơ) (tá) (ở) (guấn) (tơ) (chin`) (hoa`) (luân`) (ơ`) (y`) (li:âu`) (ch'i:en-) (goan`) (ni:én) (ch'i:én) (zẩn) (mơ) (huây`) (yẩu) (rấn) (nưa)",
+          "nghia": "Cứ chiểu theo thuyết tiến hoá của Darwin, vào 260 triệu năm trước lẽ nào đã có con người được?"
+        }
+      ]
     }
   ]
 };
