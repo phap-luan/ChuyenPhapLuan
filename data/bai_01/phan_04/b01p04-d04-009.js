@@ -1,0 +1,32 @@
+/* Exported Rich Text & Table Data */
+(function() {
+  window.RENDER_PAYLOAD = {
+    cau_id: "b01p04-d04-009",
+    editorHtml: "<div style=\"margin-bottom: 12px; line-height: 1.5\">\n        <p>\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Nguyên Văn:</span> [(b01p04-d04-009)]<br>\n          <span id=\"matrixTableWrapper\"><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_0\">[(ru2)]</td><td id=\"m_audio_1\">[(fa3)(guo2)]</td><td id=\"m_audio_2\"></td><td id=\"m_audio_3\">[(nan2)(fei1)]</td><td id=\"m_audio_4\"></td><td id=\"m_audio_5\">[(a1)(er3)(bei1)(si1)(shan1)]</td><td id=\"m_audio_6\">[(you2)(xu3)(duo1)]</td><td id=\"m_audio_7\">[(yan2)(dong4)(de)]</td><td id=\"m_audio_8\">[(shi2)(ban3)(bi4)(hua4)]</td><td id=\"m_audio_9\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_0\">(rú)</td><td id=\"m_yueyin_1\">(fả cúa)</td><td id=\"m_yueyin_2\"></td><td id=\"m_yueyin_3\">(nán fây-)</td><td id=\"m_yueyin_4\"></td><td id=\"m_yueyin_5\">(a-)(ở pây- sư-)(shan-)</td><td id=\"m_yueyin_6\">(yấu)(xủy tua-)</td><td id=\"m_yueyin_7\">(yén tung`)(tơ)</td><td id=\"m_yueyin_8\">(shí* pản)(pi` hoa`)</td><td id=\"m_yueyin_9\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_0\">如</td><td id=\"m_hanzi_1\">法國</td><td id=\"m_hanzi_2\">、</td><td id=\"m_hanzi_3\">南非</td><td id=\"m_hanzi_4\">、</td><td id=\"m_hanzi_5\">阿爾卑斯山</td><td id=\"m_hanzi_6\">有許多</td><td id=\"m_hanzi_7\">岩洞的</td><td id=\"m_hanzi_8\">石板<font color=\"#ec4899\">壁畫</font></td><td id=\"m_hanzi_9\">,</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_0\">rú</td><td id=\"m_pinyin_1\">fǎguó</td><td id=\"m_pinyin_2\"></td><td id=\"m_pinyin_3\">nánfēi</td><td id=\"m_pinyin_4\"></td><td id=\"m_pinyin_5\">ā'ěrbēisī shān</td><td id=\"m_pinyin_6\">yǒu xǔduō</td><td id=\"m_pinyin_7\">yándòng de</td><td id=\"m_pinyin_8\">shíbǎn bìhuà</td><td id=\"m_pinyin_9\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_0\">như</td><td id=\"m_nghia_1\">Pháp quốc</td><td id=\"m_nghia_2\"></td><td id=\"m_nghia_3\">Nam Phi</td><td id=\"m_nghia_4\"></td><td id=\"m_nghia_5\">A Nhĩ Ti Tư sơn</td><td id=\"m_nghia_6\">có rất nhiều</td><td id=\"m_nghia_7\">hang động về</td><td id=\"m_nghia_8\">phiến đá <font color=\"#ec4899\">bích họa</font></td><td id=\"m_nghia_9\"></td></tr></tbody></table><br><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_10\">[(ke4)(de)]</td><td id=\"m_audio_11\">[(shi2)(fen1)(bi1)(zhen1)]</td><td id=\"m_audio_12\"></td><td id=\"m_audio_13\">[(huo2)(ling2)(huo2)(xian4)]</td><td id=\"m_audio_14\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_10\">(khưa`)(tơ)</td><td id=\"m_yueyin_11\">(shí* fân-)(pi- trân-)</td><td id=\"m_yueyin_12\"></td><td id=\"m_yueyin_13\">(húa líng húa xi:en`)</td><td id=\"m_yueyin_14\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_10\">刻的</td><td id=\"m_hanzi_11\">十分逼真</td><td id=\"m_hanzi_12\">,</td><td id=\"m_hanzi_13\">活靈活現</td><td id=\"m_hanzi_14\">。</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_10\">kè de</td><td id=\"m_pinyin_11\">shífēn bīzhēn</td><td id=\"m_pinyin_12\"></td><td id=\"m_pinyin_13\">huólínghuóxiàn</td><td id=\"m_pinyin_14\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_10\">khắc được</td><td id=\"m_nghia_11\">thập phần như thật</td><td id=\"m_nghia_12\"></td><td id=\"m_nghia_13\">hoạt linh hoạt hiện</td><td id=\"m_nghia_14\"></td></tr></tbody></table><br></span><span style=\"color: rgb(100, 116, 139); font-size: 10px; font-weight: bold;\">Tạm Dịch:</span></p><p><font color=\"#000000\"><b>như Pháp quốc, Nam Phi, A Nhĩ Ti Tư sơn có rất nhiều hang động về phiến đá bích họa,</b></font></p><p><font color=\"#000000\"><b>khắc được thập phần như thật, hoạt linh hoạt hiện.</b></font></p>\n        <p style=\"margin-top: 5px;\">\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Bản dịch trong sách:</span><br>\n          <span style=\"font-size: 16px; font-weight: bold; color: #000000;\">Chẳng hạn có rất nhiều bức bích hoạ đá trong các động đá tại Pháp, Nam Phi, và dãy núi Alps;&nbsp;</span></p><p style=\"margin-top: 5px;\"><span style=\"font-size: 16px; font-weight: bold; color: #000000;\">chúng được khắc hết sức chân thực và sống động.</span>\n        </p>\n      </div>",
+    tableData: [{"hanzi":"如","audio":"[(ru2)]","pinyin":"rú","yueyin":"(rú)","nghia":"như"},{"hanzi":"法國","audio":"[(fa3)(guo2)]","pinyin":"fǎguó","yueyin":"(fả cúa)","nghia":"Pháp quốc"},{"hanzi":"南非","audio":"[(nan2)(fei1)]","pinyin":"nánfēi","yueyin":"(nán fây-)","nghia":"Nam Phi"},{"hanzi":"阿爾卑斯山","audio":"[(a1)(er3)(bei1)(si1)(shan1)]","pinyin":"ā'ěrbēisī shān","yueyin":"(a-)(ở pây- sư-)(shan-)","nghia":"A Nhĩ Ti Tư sơn, núi An-pơ (Alps)"},{"hanzi":"有許多","audio":"[(you2)(xu3)(duo1)]","pinyin":"yǒu xǔduō","yueyin":"(yấu)(xủy tua-)","nghia":"có rất nhiều"},{"hanzi":"岩洞的","audio":"[(yan2)(dong4)(de)]","pinyin":"yándòng de","yueyin":"(yén tung`)(tơ)","nghia":"hang động về"},{"hanzi":"石板壁畫","audio":"[(shi2)(ban3)(bi4)(hua4)]","pinyin":"shíbǎn bìhuà","yueyin":"(shí* pản)(pi` hoa`)","nghia":"phiến đá bích họa"},{"hanzi":"刻的","audio":"[(ke4)(de)]","pinyin":"kè de","yueyin":"(khưa`)(tơ)","nghia":"khắc được (的 = 得)"},{"hanzi":"十分逼真","audio":"[(shi2)(fen1)(bi1)(zhen1)]","pinyin":"shífēn bīzhēn","yueyin":"(shí* fân-)(pi- trân-)","nghia":"thập phần như thật"},{"hanzi":"活靈活現","audio":"[(huo2)(ling2)(huo2)(xian4)]","pinyin":"huólínghuóxiàn","yueyin":"(húa líng húa xi:en`)","nghia":"hoạt linh hoạt hiện (linh hoạt rõ ràng)"}]
+  };
+
+  window.renderContent = function(targetEditorId, targetTableId) {
+    if (targetEditorId) {
+      var editorEl = document.getElementById(targetEditorId);
+      if (editorEl) editorEl.innerHTML = window.RENDER_PAYLOAD.editorHtml;
+    }
+    
+    if (targetTableId) {
+      var tableEl = document.getElementById(targetTableId);
+      if (tableEl) {
+        var html = '<table border="1" style="border-collapse: collapse; width: 100%;">';
+        html += '<thead><tr><th>Hanzi</th><th>Audio</th><th>Pinyin</th><th>Yueyin</th><th>Nghĩa</th></tr></thead><tbody>';
+        window.RENDER_PAYLOAD.tableData.forEach(function(item) {
+          html += '<tr><td>' + item.hanzi + '</td><td>' + item.audio + '</td><td>' + item.pinyin + '</td><td>' + item.yueyin + '</td><td>' + item.nghia + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        tableEl.innerHTML = html;
+      }
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", function() {
+    window.renderContent("rendered-editor", "rendered-table");
+  });
+})();

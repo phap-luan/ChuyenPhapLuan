@@ -353,6 +353,109 @@ window.CURRENT_PHAN_DATA = {
           "nghia": "Những con khỉ mấy chục vạn năm trước, làm sao có được mức độ nghệ thuật cao như thế?"
         }
       ]
+    },
+    {
+      "doan_so": 5,
+      "content": [
+        {
+          "cau_id": "b01p04-d05-001",
+          "hanzi": "  再說遠一點的，非洲有個加蓬共和國有鈾礦石，",
+          "pinyin": "zài shuō yuǎn yì diǎn de fēi zhōu yǒu gè jiā péng gòng hé guó yǒu yóu kuàng shí",
+          "yueyin": "(zai`) (shua-) (doản) (y`) (ti:ẻn) (tơ) (fây-) (trâu-) (yẩu) (cưa`) (chi:a-) (p'ấng) (cung`) (hứa) (cúa) (yẩu) (yấu) (khoang`) (shí*)",
+          "nghia": "Nói xa hơn nữa, ở châu Phi có nước Cộng Hoà Gabon có một mỏ quặng uranium;"
+        },
+        {
+          "cau_id": "b01p04-d05-002",
+          "hanzi": "這個國家比較落後，自己不能夠提煉鈾，把它出口到先進國家。",
+          "pinyin": "zhè ge guó jiā bǐ jiào luò hòu zì jǐ bù néng gòu tí liàn yóu bǎ tā chū kǒu dào xiān jìn guó jiā",
+          "yueyin": "(trưa`) (cưa) (cúa) (chi:a-) (pỉ) (chi:ao`) (lua`) (hâu`) (zư`*) (chỉ) (pu`) (nấng) (câu`) (thí) (li:en`) (yấu) (pả) (tha-) (tr'u-) (khẩu) (tao`) (xi:en-) (chin`) (cúa) (chi:a-)",
+          "nghia": "nước này có phần lạc hậu, tự mình không thể chiết luyện uranium, [nên phải] xuất khẩu [quặng] sang những nước tiên tiến."
+        },
+        {
+          "cau_id": "b01p04-d05-003",
+          "hanzi": "一九七二年，法國一家工廠進口了這種鈾礦石。",
+          "pinyin": "yī jiǔ qī èr nián fǎ guó yì jiā gōng chǎng jìn kǒu le zhè zhǒng yóu kuàng shí",
+          "yueyin": "(y-) (chi:ẩu) (ch'i-) (ơ`) (ni:én) (fả) (cúa) (y`) (chi:a-) (cung-) (tr'ảng) (chin`) (khẩu) (lơ) (trưa`) (trủng) (yấu) (khoang`) (shí*)",
+          "nghia": "Năm 1972, một nhà máy ở Pháp nhập khẩu quặng uranium ấy."
+        },
+        {
+          "cau_id": "b01p04-d05-004",
+          "hanzi": "經過化驗發現這種鈾礦石都是被提煉過、利用過的。",
+          "pinyin": "jīng guò huà yàn fā xiàn zhè zhǒng yóu kuàng shí dōu shì bèi tí liàn guo lì yòng guo de",
+          "yueyin": "(ching-) (cua`) (hoa`) (yen`) (fa-) (xi:en`) (trưa`) (trủng) (yấu) (khoang`) (shí*) (tâu-) (shi*`) (pây`) (thí) (li:en`) (cua) (li`) (yung`) (cua) (tơ)",
+          "nghia": "Qua hoá nghiệm đã phát hiện rằng quặng uranium này đã được chiết luyện và đã bị sử dụng."
+        },
+        {
+          "cau_id": "b01p04-d05-005",
+          "hanzi": "覺的很奇怪，就派出科技人員去考察，許多國家的科學家都去考察。",
+          "pinyin": "jué de hěn qí guài jiù pài chū kē jì rén yuán qù kǎo chá xǔ duō guó jiā de kē xué jiā dōu qù kǎo chá",
+          "yueyin": "(chuế) (tơ) (hẩn) (ch'í) (coai`) (chi:âu`) (p'ai`) (tr'u-) (khưa-) (chi`) (rấn) (doán) (ch'uy`) (khảo) (tr'á) (xủy) (tua-) (cúa) (chi:a-) (tơ) (khưa-) (xuế) (chi:a-) (tâu-) (ch'uy`) (khảo) (tr'á)",
+          "nghia": "Thấy quá lạ, họ bèn phái những nhân viên khoa học kỹ thuật đi khảo sát, khoa học gia nhiều nước khác cũng đi khảo sát."
+        },
+        {
+          "cau_id": "b01p04-d05-006",
+          "hanzi": "最後證實這個鈾礦是個大型核反應堆，而且布局非常合理，我們現在的人都不可能創造出來的。",
+          "pinyin": "zuì hòu zhèng shí zhè ge yóu kuàng shì gè dà xíng hé fǎn yìng duī ér qiě bù jú fēi cháng hé lǐ wǒ men xiàn zài de rén dōu bù kě néng chuàng zào chū lái de",
+          "yueyin": "(zuây`) (hâu`) (trâng`) (shí*) (trưa`) (cưa) (yấu) (khoang`) (shi*`) (cưa`) (ta`) (xíng) (hứa) (fản) (ying`) (tuây-) (ớ) (ch'i:ể) (pu`) (chúy) (fây-) (tr'áng) (hứa) (lỉ) (gủa) (mân) (xi:en`) (zai`) (tơ) (rấn) (tâu-) (pu`) (khửa) (nấng) (tr'oang`) (zao`) (tr'u-) (lái) (tơ)",
+          "nghia": "Cuối cùng kiểm chứng được rằng mỏ quặng uranium kia chính là một lò phản ứng hạt nhân cỡ lớn; hơn nữa bố cục hết sức hợp lý; con người hiện đại chúng ta không thể tạo dựng."
+        },
+        {
+          "cau_id": "b01p04-d05-007",
+          "hanzi": "那麼，甚麼時候建成的呢？",
+          "pinyin": "nà me shén me shí hou jiàn chéng de ne",
+          "yueyin": "(na`) (mơ) (shấn) (mơ) (shí*) (hâu) (chi:en`) (tr'ấng) (tơ) (nưa)",
+          "nghia": "Vậy thử hỏi nó được xây dựng vào thời gian nào?"
+        },
+        {
+          "cau_id": "b01p04-d05-008",
+          "hanzi": "是二十億年前，它運轉了五十萬年。",
+          "pinyin": "shì èr shí yì nián qián tā yùn zhuǎn le wǔ shí wàn nián",
+          "yueyin": "(shi*`) (ơ`) (shí*) (y`) (ni:én) (ch'i:én) (tha-) (duyn`) (troản) (lơ) (ủ) (shí*) (goan`) (ni:én)",
+          "nghia": "Vào 2 tỷ năm trước; nó đã được vận hành 50 vạn năm."
+        },
+        {
+          "cau_id": "b01p04-d05-009",
+          "hanzi": "這簡直是天文數字，按照達爾文進化論根本解釋不了，這些事情非常多。",
+          "pinyin": "zhè jiǎn zhí shì tiān wén shù zì àn zhào dá ěr wén jìn huà lùn gēn běn jiě shì bu liǎo zhè xiē shì qing fēi cháng duō",
+          "yueyin": "(trưa`) (chi:ẻn) (trí*) (shi*`) (thi:en-) (guấn) (shu`) (zư`*) (an`) (trao`) (tá) (ở) (guấn) (chin`) (hoa`) (luân`) (cân-) (pẩn) (chi:ể) (shi*`) (pu) (li:ảo) (trưa`) (xi:ê-) (shi*`) (ch'ing) (fây-) (tr'áng) (tua-)",
+          "nghia": "Điều ấy quả là những chữ số thiên văn; chiểu theo thuyết tiến hoá của Darwin thì không thể nào giải thích nổi; sự tình như thế có rất nhiều."
+        },
+        {
+          "cau_id": "b01p04-d05-010",
+          "hanzi": "現在科技界發現的東西足以改變我們今天的教科書了。",
+          "pinyin": "xiàn zài kē jì jiè fā xiàn de dōng xi zú yǐ gǎi biàn wǒ men jīn tiān de jiào kē shū le",
+          "yueyin": "(xi:en`) (zai`) (khưa-) (chi`) (chi:ê`) (fa-) (xi:en`) (tơ) (tung-) (xi) (zú) (ỷ) (cải) (pi:en`) (gủa) (mân) (chin-) (thi:en-) (tơ) (chi:ao`) (khưa-) (shu-) (lơ)",
+          "nghia": "Những gì mà giới khoa học kỹ thuật phát hiện hôm nay đã đủ để thay đổi sách giáo khoa hiện nay của chúng ta."
+        },
+        {
+          "cau_id": "b01p04-d05-011",
+          "hanzi": "人類固有的舊觀念形成一套工作、思維方法後，很難接受新的認識。",
+          "pinyin": "rén lèi gù yǒu de jiù guān niàn xíng chéng yí tào gōng zuò sī wéi fāng fǎ hòu hěn nán jiē shòu xīn de rèn shi",
+          "yueyin": "(rấn) (lây`) (cu`) (yẩu) (tơ) (chi:âu`) (coan-) (ni:en`) (xíng) (tr'ấng) (ý) (thao`) (cung-) (zua`) (sư-) (guấy) (fang-) (fả) (hâu`) (hẩn) (nán) (chi:ê-) (shâu`) (xin-) (tơ) (rân`) (shi*)",
+          "nghia": "[Khi] quan niệm cũ cố hữu đã hình thành hệ thống và phương pháp tư duy, [thì] rất khó tiếp thu nhận thức mới."
+        },
+        {
+          "cau_id": "b01p04-d05-012",
+          "hanzi": "真理出現了也不敢去接受它，本能的產生一種排斥。",
+          "pinyin": "zhēn lǐ chū xiàn le yě bù gǎn qù jiē shòu tā běn néng de chǎn shēng yì zhǒng pái chì",
+          "yueyin": "(trân-) (lỉ) (tr'u-) (xi:en`) (lơ) (yể) (pu`) (cản) (ch'uy`) (chi:ê-) (shâu`) (tha-) (pẩn) (nấng) (tơ) (tr'ản) (shâng-) (y`) (trủng) (p'ái) (tr'i*`)",
+          "nghia": "Khi chân lý xuất hiện [người ta] không dám tiếp thụ, mà lại bài xích nó theo bản năng."
+        },
+        {
+          "cau_id": "b01p04-d05-013",
+          "hanzi": "由於傳統觀念的影響，現在沒有人去系統的整理這些東西，所以人的觀念老是跟不上發展，",
+          "pinyin": "yóu yú chuán tǒng guān niàn de yǐng xiǎng xiàn zài méi yǒu rén qù xì tǒng de zhěng lǐ zhè xiē dōng xi suǒ yǐ rén de guān niàn lǎo shì gēn bu shàng fā zhǎn",
+          "yueyin": "(yấu) (úy) (tr'oán) (thủng) (coan-) (ni:en`) (tơ) (yỉng) (xi:ảng) (xi:en`) (zai`) (mấy) (yẩu) (rấn) (ch'uy`) (xi`) (thủng) (tơ) (trẩng) (lỉ) (trưa`) (xi:ê-) (tung-) (xi) (sủa) (ỷ) (rấn) (tơ) (coan-) (ni:en`) (lảo) (shi*`) (cân-) (pu) (shang`) (fa-) (trản)",
+          "nghia": "Vì ảnh hưởng của những quan niệm truyền thống, hiện nay không có ai [đứng ra] chỉnh lý điều này một cách có hệ thống; vậy nên quan niệm của người ta luôn không theo kịp sự phát triển;"
+        },
+        {
+          "cau_id": "b01p04-d05-014",
+          "hanzi": "你一談到這些東西，雖然它沒有普及出來，已經被發現了，可有人就說是迷信，接受不了。",
+          "pinyin": "nǐ yì tán dào zhè xiē dōng xi suī rán tā méi yǒu pǔ jí chū lái yǐ jīng bèi fā xiàn le kě yǒu rén jiù shuō shì mí xìn jiē shòu bu liǎo",
+          "yueyin": "(nỉ) (y`) (thán) (tao`) (trưa`) (xi:ê-) (tung-) (xi) (suây-) (rán) (tha-) (mấy) (yẩu) (p'ủ) (chí) (tr'u-) (lái) (ỷ) (ching-) (pây`) (fa-) (xi:en`) (lơ) (khửa) (yẩu) (rấn) (chi:âu`) (shua-) (shi*`) (mí) (xin`) (chi:ê-) (shâu`) (pu) (li:ảo)",
+          "nghia": "[nếu] chư vị có nói đến điều như thế—tuy nó chưa được phổ biến nhưng đã được phát hiện rồi—[thì] vẫn có người nói đấy là ‘mê tín’, không [chịu] tiếp nhận."
+        }
+      ]
     }
   ]
 };

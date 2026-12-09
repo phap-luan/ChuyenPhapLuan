@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Công cụ Tách câu Trung - Việt sang Excel</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tải Font chữ hỗ trợ tốt cả Tiếng Việt và Tiếng Trung (Noto Sans SC + Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Tải Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '"Noto Sans SC"', '"Microsoft YaHei"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col antialiased selection:bg-teal-100 selection:text-teal-900">
+
+    <!-- Thanh Header -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-20 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="bg-gradient-to-br from-teal-500 to-sky-600 text-white p-2 rounded-xl shadow-sm">
+                    <i data-lucide="split-square-vertical" class="w-6 h-6"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Tách Câu Trung - Việt</h1>
+                    <p class="text-xs text-slate-500 hidden sm:block">Phân tách tự động theo dấu chấm & xuất chuẩn bảng Excel</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 text-xs font-medium text-slate-500 bg-slate-100 px-3 py-1.5 rounded-full">
+                <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
+                <span>Hỗ trợ Tiếng Việt & 中文</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Nội dung chính: Bố cục 2 cột trên màn hình lớn -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            
+            <!-- CỘT TRÁI: Khu vực nhập liệu & Tùy chọn (5 cột trên desktop) -->
+            <section class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 flex flex-col gap-4">
+                <!-- Tiêu đề & Nút thao tác nhanh -->
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h2 class="text-base font-semibold text-slate-800 flex items-center gap-2">
+                        <i data-lucide="file-text" class="w-4 h-4 text-teal-600"></i>
+                        Đoạn văn bản gốc
+                    </h2>
+                    <div class="flex items-center gap-1.5">
+                        <button id="btn-paste" type="button" title="Dán văn bản từ bộ nhớ tạm"
+                            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 active:bg-slate-300 rounded-lg transition-colors">
+                            <i data-lucide="clipboard-paste" class="w-3.5 h-3.5 text-sky-600"></i>
+                            Dán
+                        </button>
+                        <button id="btn-sample" type="button" title="Chèn văn bản mẫu song ngữ Trung - Việt"
+                            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-teal-700 bg-teal-50 hover:bg-teal-100 active:bg-teal-200 rounded-lg transition-colors">
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-teal-600"></i>
+                            Dữ liệu mẫu
+                        </button>
+                        <button id="btn-clear" type="button" title="Xóa toàn bộ nội dung"
+                            class="inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium text-rose-600 bg-rose-50 hover:bg-rose-100 active:bg-rose-200 rounded-lg transition-colors">
+                            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                            Xóa
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Ô nhập liệu Textarea -->
+                <div class="relative">
+                    <textarea id="input-text" rows="10"
+                        placeholder="Nhập hoặc dán đoạn văn bản tiếng Trung (中文) hoặc tiếng Việt vào đây...&#10;&#10;Ví dụ: 今天天气很好。我们一起去公园散步吧！Hôm nay thời tiết rất đẹp. Chúng ta cùng đi dạo công viên nhé!"
+                        class="w-full rounded-xl border border-slate-300 bg-slate-50/50 p-3.5 text-sm sm:text-base text-slate-800 placeholder:text-slate-400 focus:bg-white focus:border-teal-500 focus:ring-4 focus:ring-teal-500/10 outline-none transition-all resize-y leading-relaxed"></textarea>
+                    <div class="flex justify-between items-center mt-1.5 text-xs text-slate-400 px-1">
+                        <span id="char-count">0 ký tự</span>
+                        <span>Mặc định tách theo dấu <code class="bg-slate-100 text-slate-700 px-1 rounded">.</code> và <code class="bg-slate-100 text-slate-700 px-1 rounded">。</code></span>
+                    </div>
+                </div>
+
+                <!-- Bảng Tùy chọn tách câu -->
+                <div class="bg-slate-50 rounded-xl p-4 border border-slate-200/80 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+                            Tùy chọn tách câu
+                        </span>
+                        <label class="inline-flex items-center gap-1.5 cursor-pointer text-xs font-medium text-teal-700">
+                            <input type="checkbox" id="opt-realtime" checked class="rounded text-teal-600 focus:ring-teal-500 w-3.5 h-3.5">
+                            <span>Tự động tách khi nhập</span>
+                        </label>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                        <!-- Tách thêm dấu hỏi & chấm than -->
+                        <label class="flex items-start gap-2.5 p-2 rounded-lg bg-white border border-slate-200/70 hover:border-teal-300 cursor-pointer transition-colors">
+                            <input type="checkbox" id="opt-question-exclam" checked class="mt-0.5 rounded text-teal-600 focus:ring-teal-500 w-4 h-4">
+                            <div class="text-xs">
+                                <span class="font-medium text-slate-700 block">Tách cả dấu ? và !</span>
+                                <span class="text-slate-400">Bao gồm <code class="text-slate-600">? ？ ! ！</code></span>
+                            </div>
+                        </label>
+
+                        <!-- Giữ lại dấu câu ở cuối -->
+                        <label class="flex items-start gap-2.5 p-2 rounded-lg bg-white border border-slate-200/70 hover:border-teal-300 cursor-pointer transition-colors">
+                            <input type="checkbox" id="opt-keep-punct" checked class="mt-0.5 rounded text-teal-600 focus:ring-teal-500 w-4 h-4">
+                            <div class="text-xs">
+                                <span class="font-medium text-slate-700 block">Giữ dấu câu cuối dòng</span>
+                                <span class="text-slate-400">Tắt để xóa dấu chấm cuối</span>
+                            </div>
+                        </label>
+
+                        <!-- Bảo vệ số thập phân & dấu ba chấm -->
+                        <label class="flex items-start gap-2.5 p-2 rounded-lg bg-white border border-slate-200/70 hover:border-teal-300 cursor-pointer transition-colors">
+                            <input type="checkbox" id="opt-smart-ignore" checked class="mt-0.5 rounded text-teal-600 focus:ring-teal-500 w-4 h-4">
+                            <div class="text-xs">
+                                <span class="font-medium text-slate-700 block">Bỏ qua số lẻ & dấu ...</span>
+                                <span class="text-slate-400">Không tách <code class="text-slate-600">3.14</code> hay <code class="text-slate-600">...</code></span>
+                            </div>
+                        </label>
+
+                        <!-- Tách theo xuống dòng có sẵn -->
+                        <label class="flex items-start gap-2.5 p-2 rounded-lg bg-white border border-slate-200/70 hover:border-teal-300 cursor-pointer transition-colors">
+                            <input type="checkbox" id="opt-split-newline" checked class="mt-0.5 rounded text-teal-600 focus:ring-teal-500 w-4 h-4">
+                            <div class="text-xs">
+                                <span class="font-medium text-slate-700 block">Tách theo xuống dòng</span>
+                                <span class="text-slate-400">Tách các đoạn xuống dòng</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Nút thực thi thủ công -->
+                <button id="btn-split" type="button"
+                    class="w-full py-3 px-4 bg-gradient-to-r from-teal-600 to-sky-600 hover:from-teal-700 hover:to-sky-700 text-white font-semibold rounded-xl shadow-sm hover:shadow transition-all flex items-center justify-center gap-2 text-sm sm:text-base">
+                    <i data-lucide="scissors" class="w-4 h-4"></i>
+                    Tách câu ngay
+                </button>
+            </section>
+
+            <!-- CỘT PHẢI: Bảng kết quả & Nút Copy Excel (7 cột trên desktop) -->
+            <section class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col overflow-hidden">
+                <!-- Thanh công cụ phía trên bảng -->
+                <div class="p-5 border-b border-slate-200 bg-slate-50/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="flex items-center gap-2.5">
+                        <h2 class="text-base font-semibold text-slate-800 flex items-center gap-2">
+                            <i data-lucide="table-2" class="w-4 h-4 text-sky-600"></i>
+                            Kết quả phân dòng
+                        </h2>
+                        <span id="sentence-badge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sky-100 text-sky-800">
+                            0 câu
+                        </span>
+                    </div>
+
+                    <!-- Các nút Copy sang Excel -->
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button id="btn-copy-content" type="button" disabled
+                            class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 disabled:opacity-40 disabled:pointer-events-none shadow-sm transition-all">
+                            <i data-lucide="copy" class="w-4 h-4"></i>
+                            <span>Copy nội dung (Dán vào Excel)</span>
+                        </button>
+
+                        <button id="btn-copy-with-index" type="button" disabled
+                            class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium text-slate-700 bg-white border border-slate-300 hover:bg-slate-100 disabled:opacity-40 disabled:pointer-events-none shadow-sm transition-all">
+                            <i data-lucide="columns-2" class="w-4 h-4 text-teal-600"></i>
+                            <span>Copy kèm STT (2 cột)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mẹo hướng dẫn dán vào Excel -->
+                <div class="px-5 py-2.5 bg-sky-50/70 border-b border-sky-100 text-xs text-sky-800 flex items-center gap-2">
+                    <i data-lucide="info" class="w-4 h-4 text-sky-600 shrink-0"></i>
+                    <span>Mẹo: Sau khi bấm <strong>Copy</strong>, mở Excel, chọn 1 ô bất kỳ và nhấn <kbd class="px-1.5 py-0.5 bg-white border border-sky-200 rounded text-[11px] font-mono">Ctrl + V</kbd> — mỗi câu sẽ tự động nằm trên một hàng riêng biệt.</span>
+                </div>
+
+                <!-- Khu vực hiển thị Bảng dữ liệu -->
+                <div class="overflow-x-auto max-h-[580px] overflow-y-auto relative">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-slate-100/90 backdrop-blur sticky top-0 z-10 text-xs font-semibold uppercase text-slate-500 border-b border-slate-200">
+                            <tr>
+                                <th class="py-3 px-4 w-16 text-center">STT</th>
+                                <th class="py-3 px-4">Nội dung câu <span class="font-normal lowercase text-slate-400">(nhấp vào ô để sửa trực tiếp)</span></th>
+                                <th class="py-3 px-3 w-14 text-center">Xóa</th>
+                            </tr>
+                        </thead>
+                        <tbody id="result-tbody" class="divide-y divide-slate-100 text-sm sm:text-base">
+                            <!-- Trạng thái trống ban đầu -->
+                            <tr id="empty-row">
+                                <td colspan="3" class="py-16 px-4 text-center text-slate-400">
+                                    <div class="flex flex-col items-center justify-center gap-2">
+                                        <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                                            <i data-lucide="list-ordered" class="w-6 h-6"></i>
+                                        </div>
+                                        <p class="text-sm font-medium text-slate-500">Chưa có dữ liệu được tách</p>
+                                        <p class="text-xs text-slate-400 max-w-xs">Hãy nhập đoạn văn bản bên trái hoặc bấm nút "Dữ liệu mẫu" để xem kết quả ngay.</p>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Thông báo nổi (Toast Notification) -->
+    <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <!-- Script xử lý logic tách câu & xuất Excel -->
+    <script>
+        // Khởi tạo icons Lucide
+        lucide.createIcons();
+
+        // Tham chiếu các phần tử DOM
+        const inputText = document.getElementById('input-text');
+        const charCount = document.getElementById('char-count');
+        const resultTbody = document.getElementById('result-tbody');
+        const sentenceBadge = document.getElementById('sentence-badge');
+
+        // Các nút bấm
+        const btnPaste = document.getElementById('btn-paste');
+        const btnSample = document.getElementById('btn-sample');
+        const btnClear = document.getElementById('btn-clear');
+        const btnSplit = document.getElementById('btn-split');
+        const btnCopyContent = document.getElementById('btn-copy-content');
+        const btnCopyWithIndex = document.getElementById('btn-copy-with-index');
+
+        // Các checkbox tùy chọn
+        const optRealtime = document.getElementById('opt-realtime');
+        const optQuestionExclam = document.getElementById('opt-question-exclam');
+        const optKeepPunct = document.getElementById('opt-keep-punct');
+        const optSmartIgnore = document.getElementById('opt-smart-ignore');
+        const optSplitNewline = document.getElementById('opt-split-newline');
+
+        // Mảng lưu trữ danh sách các câu hiện tại
+        let sentencesList = [];
+
+        // Dữ liệu mẫu song ngữ Trung - Việt
+        const SAMPLE_TEXT = `春天的阳光温暖而柔和。我们一起去公园散步吧！你喜欢喝咖啡还是喝茶？今天的气温是26.5度，非常适合出门。
+Mùa xuân ánh nắng thật ấm áp và dịu dàng. Chúng ta cùng nhau đi dạo công viên nhé! Bạn thích uống cà phê hay uống trà? Nhiệt độ hôm nay là 26.5 độ, rất thích hợp để ra ngoài... và tận hưởng không khí trong lành.`;
+
+        /**
+         * Hiển thị thông báo Toast trực quan thay cho alert()
+         */
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            
+            const colors = type === 'success' 
+                ? 'bg-slate-900 text-white border-slate-700' 
+                : 'bg-rose-600 text-white border-rose-500';
+            const iconName = type === 'success' ? 'check-circle-2' : 'alert-circle';
+
+            toast.className = `${colors} border px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 text-sm font-medium transform transition-all duration-300 translate-y-4 opacity-0 pointer-events-auto`;
+            toast.innerHTML = `
+                <i data-lucide="${iconName}" class="w-4 h-4 shrink-0 ${type === 'success' ? 'text-emerald-400' : 'text-white'}"></i>
+                <span>${message}</span>
+            `;
+
+            container.appendChild(toast);
+            lucide.createIcons({ root: toast });
+
+            // Hiệu ứng xuất hiện
+            requestAnimationFrame(() => {
+                toast.classList.remove('translate-y-4', 'opacity-0');
+            });
+
+            // Tự động ẩn sau 2.8 giây
+            setTimeout(() => {
+                toast.classList.add('translate-y-2', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 2800);
+        }
+
+        /**
+         * Thuật toán tách câu thông minh hỗ trợ cả Tiếng Việt & Tiếng Trung
+         */
+        function splitSentencesLogic(rawText) {
+            if (!rawText || !rawText.trim()) return [];
+
+            let text = rawText;
+            const includeQE = optQuestionExclam.checked;
+            const keepPunct = optKeepPunct.checked;
+            const smartIgnore = optSmartIgnore.checked;
+            const splitNewline = optSplitNewline.checked;
+
+            // Ký tự thay thế tạm thời (Private Use Area Unicode) để bảo vệ dấu chấm đặc biệt
+            const DOT_PLACEHOLDER = '\uE000';
+            const ELLIPSIS_PLACEHOLDER = '\uE001';
+            const CN_ELLIPSIS_PLACEHOLDER = '\uE002';
+
+            if (smartIgnore) {
+                // 1. Bảo vệ dấu ba chấm tiếng Trung (…… hoặc …)
+                text = text.replace(/……/g, CN_ELLIPSIS_PLACEHOLDER);
+                text = text.replace(/…/g, '\uE003');
+                // 2. Bảo vệ dấu ba chấm tiếng Việt/Anh (...)
+                text = text.replace(/\.{3,}/g, (match) => DOT_PLACEHOLDER.repeat(match.length));
+                // 3. Bảo vệ số thập phân (ví dụ: 3.14, 26.5)
+                text = text.replace(/(\d)\.(\d)/g, `$1${DOT_PLACEHOLDER}$2`);
+            }
+
+            // Xây dựng tập dấu câu ngắt dòng
+            // Mặc định luôn có dấu chấm tiếng Việt (.) và dấu chấm tiếng Trung (。)
+            const punctChars = includeQE ? '\\.。\\?？!！' : '\\.。';
+            
+            // Nếu chia theo xuống dòng trước, tách thành các đoạn nhỏ
+            const paragraphs = splitNewline ? text.split(/\r?\n+/) : [text];
+            let results = [];
+
+            paragraphs.forEach(para => {
+                if (!para.trim()) return;
+
+                // Regex khớp một câu kết thúc bằng nhóm dấu câu ngắt dòng (kèm ngoặc kép/ngoặc đơn đóng nếu có)
+                // Hoặc phần còn lại ở cuối đoạn không có dấu kết thúc
+                const sentenceRegex = new RegExp(`[^${punctChars}]+(?:[${punctChars}]+["'”’」』）\\)]*)?`, 'g');
+                const matches = para.match(sentenceRegex);
+
+                if (matches) {
+                    matches.forEach(item => {
+                        let cleaned = item.trim();
+                        if (!cleaned) return;
+
+                        // Khôi phục các dấu chấm đã bảo vệ
+                        if (smartIgnore) {
+                            cleaned = cleaned
+                                .replace(new RegExp(CN_ELLIPSIS_PLACEHOLDER, 'g'), '……')
+                                .replace(/\uE003/g, '…')
+                                .replace(new RegExp(DOT_PLACEHOLDER, 'g'), '.');
+                        }
+
+                        // Nếu người dùng chọn KHÔNG giữ dấu câu ở cuối dòng
+                        if (!keepPunct) {
+                            const stripEndRegex = new RegExp(`[${punctChars}]+$`);
+                            cleaned = cleaned.replace(stripEndRegex, '').trim();
+                        }
+
+                        if (cleaned.length > 0) {
+                            results.push(cleaned);
+                        }
+                    });
+                }
+            });
+
+            return results;
+        }
+
+        /**
+         * Cập nhật giao diện Bảng kết quả
+         */
+        function renderTable() {
+            // Cập nhật bộ đếm
+            sentenceBadge.textContent = `${sentencesList.length} câu`;
+
+            // Bật/tắt nút Copy
+            const hasData = sentencesList.length > 0;
+            btnCopyContent.disabled = !hasData;
+            btnCopyWithIndex.disabled = !hasData;
+
+            if (!hasData) {
+                resultTbody.innerHTML = `
+                    <tr id="empty-row">
+                        <td colspan="3" class="py-16 px-4 text-center text-slate-400">
+                            <div class="flex flex-col items-center justify-center gap-2">
+                                <div class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-400">
+                                    <i data-lucide="list-ordered" class="w-6 h-6"></i>
+                                </div>
+                                <p class="text-sm font-medium text-slate-500">Chưa có dữ liệu được tách</p>
+                                <p class="text-xs text-slate-400 max-w-xs">Hãy nhập đoạn văn bản bên trái hoặc bấm nút "Dữ liệu mẫu" để xem kết quả ngay.</p>
+                            </div>
+                        </td>
+                    </tr>
+                `;
+                lucide.createIcons({ root: resultTbody });
+                return;
+            }
+
+            // Tạo các hàng dữ liệu
+            resultTbody.innerHTML = '';
+            sentencesList.forEach((sentence, index) => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-teal-50/40 transition-colors group';
+
+                // Cột STT
+                const tdIndex = document.createElement('td');
+                tdIndex.className = 'py-2.5 px-4 text-center text-xs font-semibold text-slate-400 select-none align-top pt-3.5';
+                tdIndex.textContent = index + 1;
+
+                // Cột Nội dung (Cho phép chỉnh sửa trực tiếp)
+                const tdContent = document.createElement('td');
+                tdContent.className = 'py-2 px-3 align-top';
+
+                const editableDiv = document.createElement('div');
+                editableDiv.contentEditable = 'true';
+                editableDiv.spellcheck = false;
+                editableDiv.textContent = sentence;
+                editableDiv.className = 'w-full px-2.5 py-1.5 rounded-lg text-slate-800 leading-relaxed outline-none border border-transparent hover:border-slate-200 focus:border-teal-500 focus:bg-white focus:ring-2 focus:ring-teal-500/10 transition-all';
+                
+                // Lưu thay đổi khi người dùng sửa trực tiếp trên bảng
+                editableDiv.addEventListener('input', () => {
+                    sentencesList[index] = editableDiv.textContent;
+                });
+
+                tdContent.appendChild(editableDiv);
+
+                // Cột Xóa dòng
+                const tdAction = document.createElement('td');
+                tdAction.className = 'py-2.5 px-3 text-center align-top pt-3';
+
+                const delBtn = document.createElement('button');
+                delBtn.type = 'button';
+                delBtn.title = 'Xóa dòng này';
+                delBtn.className = 'p-1.5 text-slate-400 hover:text-rose-600 hover:bg-rose-50 rounded-lg transition-colors opacity-70 group-hover:opacity-100';
+                delBtn.innerHTML = '<i data-lucide="x" class="w-4 h-4"></i>';
+                delBtn.addEventListener('click', () => {
+                    sentencesList.splice(index, 1);
+                    renderTable();
+                });
+
+                tdAction.appendChild(delBtn);
+
+                tr.appendChild(tdIndex);
+                tr.appendChild(tdContent);
+                tr.appendChild(tdAction);
+                resultTbody.appendChild(tr);
+            });
+
+            lucide.createIcons({ root: resultTbody });
+        }
+
+        /**
+         * Thực hiện tách câu và cập nhật bảng
+         */
+        function processSplit() {
+            const raw = inputText.value;
+            charCount.textContent = `${raw.length.toLocaleString('vi-VN')} ký tự`;
+            sentencesList = splitSentencesLogic(raw);
+            renderTable();
+        }
+
+        /**
+         * Chuẩn hóa chuỗi theo chuẩn TSV (Tab-Separated Values) của Excel
+         * Nếu ô có chứa dấu xuống dòng, tab hoặc ngoặc kép thì bọc trong ngoặc kép để không bị nhảy sang ô khác khi dán vào Excel
+         */
+        function escapeForExcelCell(str) {
+            const cleanStr = (str || '').trim();
+            if (/[\r\n\t"]/.test(cleanStr)) {
+                return `"${cleanStr.replace(/"/g, '""')}"`;
+            }
+            return cleanStr;
+        }
+
+        /**
+         * Hàm Copy dữ liệu vào Clipboard (Hỗ trợ cả môi trường iFrame hạn chế quyền)
+         */
+        function copyTextToClipboard(text, buttonElement, originalLabel) {
+            if (!text) return;
+
+            const onSuccess = () => {
+                // Đổi trạng thái nút trực quan
+                const spanEl = buttonElement.querySelector('span');
+                if (spanEl) {
+                    spanEl.textContent = 'Đã copy!';
+                    buttonElement.classList.add('ring-2', 'ring-offset-1', 'ring-emerald-400');
+                    setTimeout(() => {
+                        spanEl.textContent = originalLabel;
+                        buttonElement.classList.remove('ring-2', 'ring-offset-1', 'ring-emerald-400');
+                    }, 1800);
+                }
+                showToast(`Đã copy ${sentencesList.length} câu! Hãy dán (Ctrl+V) vào Excel.`);
+            };
+
+            // Sử dụng textarea ẩn + execCommand('copy') để đảm bảo hoạt động ổn định trong mọi trình duyệt & iFrame
+            const textArea = document.createElement('textarea');
+            textArea.value = text;
+            textArea.style.position = 'fixed';
+            textArea.style.top = '-9999px';
+            textArea.style.left = '-9999px';
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+
+            try {
+                const successful = document.execCommand('copy');
+                document.body.removeChild(textArea);
+                if (successful) {
+                    onSuccess();
+                } else if (navigator.clipboard) {
+                    navigator.clipboard.writeText(text).then(onSuccess);
+                }
+            } catch (err) {
+                document.body.removeChild(textArea);
+                showToast('Không thể tự động copy, vui lòng thử lại!', 'error');
+            }
+        }
+
+        // --- SỰ KIỆN TƯƠNG TÁC ---
+
+        // Nhập liệu thời gian thực
+        inputText.addEventListener('input', () => {
+            charCount.textContent = `${inputText.value.length.toLocaleString('vi-VN')} ký tự`;
+            if (optRealtime.checked) {
+                processSplit();
+            }
+        });
+
+        // Thay đổi tùy chọn sẽ tự động cập nhật lại kết quả
+        [optQuestionExclam, optKeepPunct, optSmartIgnore, optSplitNewline].forEach(checkbox => {
+            checkbox.addEventListener('change', processSplit);
+        });
+
+        // Nút Tách câu thủ công
+        btnSplit.addEventListener('click', () => {
+            processSplit();
+            if (sentencesList.length > 0) {
+                showToast(`Đã tách thành công ${sentencesList.length} câu!`);
+            }
+        });
+
+        // Nút Dữ liệu mẫu
+        btnSample.addEventListener('click', () => {
+            inputText.value = SAMPLE_TEXT;
+            processSplit();
+            showToast('Đã chèn dữ liệu mẫu tiếng Trung & tiếng Việt!');
+        });
+
+        // Nút Xóa
+        btnClear.addEventListener('click', () => {
+            inputText.value = '';
+            sentencesList = [];
+            charCount.textContent = '0 ký tự';
+            renderTable();
+            inputText.focus();
+        });
+
+        // Nút Dán từ bộ nhớ tạm
+        btnPaste.addEventListener('click', async () => {
+            try {
+                if (navigator.clipboard && navigator.clipboard.readText) {
+                    const clipText = await navigator.clipboard.readText();
+                    if (clipText) {
+                        inputText.value = clipText;
+                        processSplit();
+                        showToast('Đã dán văn bản từ bộ nhớ tạm!');
+                    } else {
+                        showToast('Bộ nhớ tạm đang trống!', 'error');
+                    }
+                } else {
+                    inputText.focus();
+                    showToast('Hãy nhấn Ctrl+V vào ô nhập liệu để dán.', 'error');
+                }
+            } catch (err) {
+                inputText.focus();
+                showToast('Trình duyệt chặn đọc tự động, hãy nhấn Ctrl+V vào ô nhập liệu.', 'error');
+            }
+        });
+
+        // Nút Copy 1 cột (Chỉ nội dung câu - mỗi câu 1 hàng trong Excel)
+        btnCopyContent.addEventListener('click', () => {
+            if (sentencesList.length === 0) return;
+            const excelRows = sentencesList.map(s => escapeForExcelCell(s)).join('\n');
+            copyTextToClipboard(excelRows, btnCopyContent, 'Copy nội dung (Dán vào Excel)');
+        });
+
+        // Nút Copy 2 cột (STT + Tab + Nội dung câu)
+        btnCopyWithIndex.addEventListener('click', () => {
+            if (sentencesList.length === 0) return;
+            const excelRows = sentencesList
+                .map((s, idx) => `${idx + 1}\t${escapeForExcelCell(s)}`)
+                .join('\n');
+            copyTextToClipboard(excelRows, btnCopyWithIndex, 'Copy kèm STT (2 cột)');
+        });
+    </script>
+</body>
+</html>
