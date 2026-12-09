@@ -257,6 +257,102 @@ window.CURRENT_PHAN_DATA = {
           "nghia": "Cứ chiểu theo thuyết tiến hoá của Darwin, vào 260 triệu năm trước lẽ nào đã có con người được?"
         }
       ]
+    },
+    {
+      "doan_so": 4,
+      "content": [
+        {
+          "cau_id": "b01p04-d04-001",
+          "hanzi": "  在秘魯國立大學博物館裏有塊石頭，石頭上刻著一個人像，",
+          "pinyin": "zài bì lǔ guó lì dà xué bó wù guǎn lǐ yǒu kuài shí tou shí tou shàng kè zhe yí gè rén xiàng",
+          "yueyin": "(zai`) (pi`) (lủ) (cúa) (li`) (ta`) (xuế) (púa) (u`) (coản) (lỉ) (yẩu) (khoai`) (shí*) (thâu) (shí*) (thâu) (shang`) (khưa`) (trơ) (ý) (cưa`) (rấn) (xi:ang`)",
+          "nghia": "Tại bảo tàng của Đại Học Quốc Gia Peru có một khối đá; trên khối đá ấy có khắc một hình người;"
+        },
+        {
+          "cau_id": "b01p04-d04-002",
+          "hanzi": "據考察這個人像是三萬年前刻上去的。",
+          "pinyin": "jù kǎo chá zhè ge rén xiàng shì sān wàn nián qián kè shàng qù de",
+          "yueyin": "(chuy`) (khảo) (tr'á) (trưa`) (cưa) (rấn) (xi:ang`) (shi*`) (san-) (goan`) (ni:én) (ch'i:én) (khưa`) (shang`) (ch'uy`) (tơ)",
+          "nghia": "theo khảo sát thì hình người này được khắc lên đó 3 vạn năm về trước."
+        },
+        {
+          "cau_id": "b01p04-d04-003",
+          "hanzi": "可是，這個人像卻穿著衣服，戴著帽子，穿著鞋，手裏還拿著一個望遠鏡在觀察天體。",
+          "pinyin": "kě shì zhè ge rén xiàng què chuān zhe yī fu dài zhe mào zi chuān zhe xié shǒu lǐ hái ná zhe yí gè wàng yuǎn jìng zài guān chá tiān tǐ",
+          "yueyin": "(khửa) (shi*`) (trưa`) (cưa) (rấn) (xi:ang`) (ch'uê`) (tr'oan-) (trơ) (y-) (fu) (tai`) (trơ) (mao`) (zư) (tr'oan-) (trơ) (xi:ế) (shẩu) (lỉ) (hái) (ná) (trơ) (ý) (cưa`) (goang`) (doản) (ching`) (zai`) (coan-) (tr'á) (thi:en-) (thỉ)",
+          "nghia": "Nhưng hình người ấy mặc y phục, đội mũ, đi giày, trong tay lại còn cầm một chiếc kính viễn vọng đang quan sát thiên thể."
+        },
+        {
+          "cau_id": "b01p04-d04-004",
+          "hanzi": "三萬年前的人，怎麼會織布穿衣呢？",
+          "pinyin": "sān wàn nián qián de rén zěn me huì zhī bù chuān yī ne",
+          "yueyin": "(san-) (goan`) (ni:én) (ch'i:én) (tơ) (rấn) (zẩn) (mơ) (huây`) (tri*-) (pu`) (tr'oan-) (y-) (nưa)",
+          "nghia": "Con người 3 vạn năm trước hỏi biết dệt vải may áo là sao?"
+        },
+        {
+          "cau_id": "b01p04-d04-005",
+          "hanzi": "更不可思議的是，他還拿著望遠鏡觀察天體，還有一定的天文知識。",
+          "pinyin": "gèng bù kě sī yì de shì tā hái ná zhe wàng yuǎn jìng guān chá tiān tǐ hái yǒu yí dìng de tiān wén zhī shi",
+          "yueyin": "(câng`) (pu`) (khửa) (sư-) (y`) (tơ) (shi*`) (tha-) (hái) (ná) (trơ) (goang`) (doản) (ching`) (coan-) (tr'á) (thi:en-) (thỉ) (hái) (yẩu) (ý) (ting`) (tơ) (thi:en-) (guấn) (tri*-) (shi*)",
+          "nghia": "Lại càng khó tin hơn nữa, là người ấy cầm kính viễn vọng để quan sát thiên thể, vậy nhất định còn có tri thức về thiên văn."
+        },
+        {
+          "cau_id": "b01p04-d04-006",
+          "hanzi": "我們一直認為歐洲人伽利略發明的望遠鏡，到現在不過才三百多年的歷史，",
+          "pinyin": "wǒ men yì zhí rèn wéi ōu zhōu rén qié lì lüè fā míng de wàng yuǎn jìng dào xiàn zài bú guò cái sān bǎi duō nián de lì shǐ",
+          "yueyin": "(gủa) (mân) (y`) (trí*) (rân`) (guấy) (âu-) (trâu-) (rấn) (ch'i:ế) (li`) (luê`) (fa-) (míng) (tơ) (goang`) (doản) (ching`) (tao`) (xi:en`) (zai`) (pú) (cua`) (s'ái) (san-) (pải) (tua-) (ni:én) (tơ) (li`) (shỉ*)",
+          "nghia": "Chúng ta vẫn [nhìn] nhận rằng một người châu Âu là Galileo là người đã phát minh ra kính viễn vọng; tính đến nay mới hơn 3 trăm năm lịch sử;"
+        },
+        {
+          "cau_id": "b01p04-d04-007",
+          "hanzi": "可三萬年前是誰發明了這個望遠鏡呢？",
+          "pinyin": "kě sān wàn nián qián shì shéi fā míng le zhè ge wàng yuǎn jìng ne",
+          "yueyin": "(khửa) (san-) (goan`) (ni:én) (ch'i:én) (shi*`) (shấy) (fa-) (míng) (lơ) (trưa`) (cưa) (goang`) (doản) (ching`) (nưa)",
+          "nghia": "vậy ai là người đã phát minh ra kính viễn vọng 3 vạn năm trước?"
+        },
+        {
+          "cau_id": "b01p04-d04-008",
+          "hanzi": "還有許許多多不解之迷。",
+          "pinyin": "hái yǒu xǔ xǔ duō duō bù jiě zhī mí",
+          "yueyin": "(hái) (yẩu) (xủy) (xủy) (tua-) (tua-) (pu`) (chi:ể) (tri*-) (mí)",
+          "nghia": "Còn rất nhiều chỗ mê khó giải thích nữa."
+        },
+        {
+          "cau_id": "b01p04-d04-009",
+          "hanzi": "如法國、南非、阿爾卑斯山有許多岩洞的石板壁畫，刻的十分逼真，活靈活現。",
+          "pinyin": "rú fǎ guó nán fēi ā ěr bēi sī shān yǒu xǔ duō yán dòng de shí bǎn bì huà kè de shí fēn bī zhēn huó líng huó xiàn",
+          "yueyin": "(rú) (fả) (cúa) (nán) (fây-) (a-) (ở) (pây-) (sư-) (shan-) (yẩu) (xủy) (tua-) (yén) (tung`) (tơ) (shí*) (pản) (pi`) (hoa`) (khưa`) (tơ) (shí*) (fân-) (pi-) (trân-) (húa) (líng) (húa) (xi:en`)",
+          "nghia": "Chẳng hạn có rất nhiều bức bích hoạ đá trong các động đá tại Pháp, Nam Phi, và dãy núi Alps; chúng được khắc hết sức chân thực và sống động."
+        },
+        {
+          "cau_id": "b01p04-d04-010",
+          "hanzi": "刻上去的人，非常精美，還塗了一種礦物質顏料。",
+          "pinyin": "kè shàng qù de rén fēi cháng jīng měi hái tú le yì zhǒng kuàng wù zhì yán liào",
+          "yueyin": "(khưa`) (shang`) (ch'uy`) (tơ) (rấn) (fây-) (tr'áng) (ching-) (mẩy) (hái) (thú) (lơ) (y`) (trủng) (khoang`) (u`) (tri*`) (yén) (li:ao`)",
+          "nghia": "Những hình người được khắc trông vô cùng tinh tế và đẹp, và được tô với chất liệu màu là một thứ khoáng chất."
+        },
+        {
+          "cau_id": "b01p04-d04-011",
+          "hanzi": "可是，這些人都是現代人的裝束，有點像西服，穿著緊腿褲。",
+          "pinyin": "kě shì zhè xiē rén dōu shì xiàn dài rén de zhuāng shù yǒu diǎn xiàng xī fú chuān zhe jǐn tuǐ kù",
+          "yueyin": "(khửa) (shi*`) (trưa`) (xi:ê-) (rấn) (tâu-) (shi*`) (xi:en`) (tai`) (rấn) (tơ) (troang-) (shu`) (yẩu) (ti:ẻn) (xi:ang`) (xi-) (fú) (tr'oan-) (trơ) (chỉn) (thuẩy) (khu`)",
+          "nghia": "Nhưng họ vận trang phục người hiện đại, tương tự Âu phục, mặc quần nịt."
+        },
+        {
+          "cau_id": "b01p04-d04-012",
+          "hanzi": "有的拿著煙斗一樣的東西，有的拿著文明棍，戴著帽子。",
+          "pinyin": "yǒu de ná zhe yān dǒu yí yàng de dōng xi yǒu de ná zhe wén míng gùn dài zhe mào zi",
+          "yueyin": "(yẩu) (tơ) (ná) (trơ) (yen-) (tẩu) (ý) (yang`) (tơ) (tung-) (xi) (yẩu) (tơ) (ná) (trơ) (guấn) (míng) (cuân`) (tai`) (trơ) (mao`) (zư)",
+          "nghia": "Có người tay cầm thứ như cái tẩu thuốc, có người cầm ba-toong, có người đội mũ."
+        },
+        {
+          "cau_id": "b01p04-d04-013",
+          "hanzi": "幾十萬年前的猴子，怎麼能有這麼高的藝術水平呢？",
+          "pinyin": "jǐ shí wàn nián qián de hóu zi zěn me néng yǒu zhè me gāo de yì shù shuǐ píng ne",
+          "yueyin": "(chỉ) (shí*) (goan`) (ni:én) (ch'i:én) (tơ) (hấu) (zư) (zẩn) (mơ) (nấng) (yẩu) (trưa`) (mơ) (cao-) (tơ) (y`) (shu`) (shuẩy) (p'íng) (nưa)",
+          "nghia": "Những con khỉ mấy chục vạn năm trước, làm sao có được mức độ nghệ thuật cao như thế?"
+        }
+      ]
     }
   ]
 };
