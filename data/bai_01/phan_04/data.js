@@ -456,6 +456,135 @@ window.CURRENT_PHAN_DATA = {
           "nghia": "[nếu] chư vị có nói đến điều như thế—tuy nó chưa được phổ biến nhưng đã được phát hiện rồi—[thì] vẫn có người nói đấy là ‘mê tín’, không [chịu] tiếp nhận."
         }
       ]
+    },
+    {
+      "doan_so": 6,
+      "content": [
+        {
+          "cau_id": "b01p04-d06-001",
+          "hanzi": "  國外許多大膽的科學家已經公開承認它是一種史前文化，是我們人類本次文明以前的文明，",
+          "pinyin": "guó wài xǔ duō dà dǎn de kē xué jiā yǐ jīng gōng kāi chéng rèn tā shì yì zhǒng shǐ qián wén huà shì wǒ men rén lèi běn cì wén míng yǐ qián de wén míng",
+          "yueyin": "(cúa) (goai`) (xủy) (tua-) (ta`) (tản) (tơ) (khưa-) (xuế) (chi:a-) (ỷ) (ching-) (cung-) (khai-) (tr'ấng) (rân`) (tha-) (shi*`) (y`) (trủng) (shỉ*) (ch'i:én) (guấn) (hoa`) (shi*`) (gủa) (mân) (rấn) (lây`) (pẩn) (s'ư`) (guấn) (míng) (ỷ) (ch'i:én) (tơ) (guấn) (míng)",
+          "nghia": "Nhiều nhà khoa học dũng cảm ở nước ngoài đã công khai thừa nhận rằng chúng [thuộc về] văn hoá tiền sử, là nền văn minh có trước nền văn minh lần này của nhân loại chúng ta;"
+        },
+        {
+          "cau_id": "b01p04-d06-002",
+          "hanzi": "就是在我們這次文明以前還存在著文明時期，而且還不止一次。",
+          "pinyin": "jiù shì zài wǒ men zhè cì wén míng yǐ qián hái cún zài zhe wén míng shí qī ér qiě hái bù zhǐ yí cì",
+          "yueyin": "(chi:âu`) (shi*`) (zai`) (gủa) (mân) (trưa`) (s'ư`) (guấn) (míng) (ỷ) (ch'i:én) (hái) (s'uấn) (zai`) (trơ) (guấn) (míng) (shí*) (ch'i-) (ớ) (ch'i:ể) (hái) (pu`) (trỉ*) (ý) (s'ư`)",
+          "nghia": "chính là trước nền văn minh kỳ này của chúng ta đã tồn tại [những] thời kỳ văn minh khác, hơn nữa [đã] không chỉ một lần."
+        },
+        {
+          "cau_id": "b01p04-d06-003",
+          "hanzi": "從出土文物看，都不是一個文明時期的產物。",
+          "pinyin": "cóng chū tǔ wén wù kàn dōu bú shì yí gè wén míng shí qī de chǎn wù",
+          "yueyin": "(s'úng) (tr'u-) (thủ) (guấn) (u`) (khan`) (tâu-) (pú) (shi*`) (ý) (cưa`) (guấn) (míng) (shí*) (ch'i-) (tơ) (tr'ản) (u`)",
+          "nghia": "Khảo sát những văn vật khai quật được, [người ta] thấy rằng đều không là sản vật của một thời kỳ văn minh."
+        },
+        {
+          "cau_id": "b01p04-d06-004",
+          "hanzi": "所以認為人類多次文明遭到毀滅性的打擊之後，只有少數人活下來了，過著原始生活，",
+          "pinyin": "suǒ yǐ rèn wéi rén lèi duō cì wén míng zāo dào huǐ miè xìng de dǎ jī zhī hòu zhǐ yǒu shǎo shù rén huó xià lái le guò zhe yuán shǐ shēng huó",
+          "yueyin": "(sủa) (ỷ) (rân`) (guấy) (rấn) (lây`) (tua-) (s'ư`) (guấn) (míng) (zao-) (tao`) (huẩy) (mi:ê`) (xing`) (tơ) (tả) (chi-) (tri*-) (hâu`) (trỉ*) (yẩu) (shảo) (shu`) (rấn) (húa) (xi:a`) (lái) (lơ) (cua`) (trơ) (doán) (shỉ*) (shâng-) (húa)",
+          "nghia": "Do vậy [người ta] nhìn nhận rằng nhiều lần văn minh nhân loại gặp phải đợt huỷ diệt, chỉ có một số ít người sống sót; sau đó sống một cuộc sống nguyên thuỷ,"
+        },
+        {
+          "cau_id": "b01p04-d06-005",
+          "hanzi": "又逐漸的繁衍出新的人類，進入新的文明。",
+          "pinyin": "yòu zhú jiàn de fán yǎn chū xīn de rén lèi jìn rù xīn de wén míng",
+          "yueyin": "(yâu`) (trú) (chi:en`) (tơ) (fán) (yẻn) (tr'u-) (xin-) (tơ) (rấn) (lây`) (chin`) (ru`) (xin-) (tơ) (guấn) (míng)",
+          "nghia": "dần dần sinh sôi thành [xã hội] nhân loại mới, tiến vào nền văn minh mới."
+        },
+        {
+          "cau_id": "b01p04-d06-006",
+          "hanzi": "然後又走向毀滅，再繁衍出新的人類，它就是經過不同的這樣一個個周期變化的。",
+          "pinyin": "rán hòu yòu zǒu xiàng huǐ miè zài fán yǎn chū xīn de rén lèi tā jiù shì jīng guò bù tóng de zhè yàng yí gè gè zhōu qī biàn huà de",
+          "yueyin": "(rán) (hâu`) (yâu`) (zẩu) (xi:ang`) (huẩy) (mi:ê`) (zai`) (fán) (yẻn) (tr'u-) (xin-) (tơ) (rấn) (lây`) (tha-) (chi:âu`) (shi*`) (ching-) (cua`) (pu`) (thúng) (tơ) (trưa`) (yang`) (ý) (cưa`) (cưa`) (trâu-) (ch'i-) (pi:en`) (hoa`) (tơ)",
+          "nghia": "Sau đó lại đi đến huỷ diệt, dần dần sinh sôi thành nhân loại mới; nó đã trải qua những chu kỳ biến đổi như thế."
+        },
+        {
+          "cau_id": "b01p04-d06-007",
+          "hanzi": "物理學家講，物質運動是有規律的，我們整個宇宙的變化也是有規律的。",
+          "pinyin": "wù lǐ xué jiā jiǎng wù zhì yùn dòng shì yǒu guī lǜ de wǒ men zhěng gè yǔ zhòu de biàn huà yě shì yǒu guī lǜ de",
+          "yueyin": "(u`) (lỉ) (xuế) (chi:a-) (chi:ảng) (u`) (tri*`) (duyn`) (tung`) (shi*`) (yẩu) (cuây-) (luy`) (tơ) (gủa) (mân) (trẩng) (cưa`) (ủy) (trâu`) (tơ) (pi:en`) (hoa`) (yể) (shi*`) (yẩu) (cuây-) (luy`) (tơ)",
+          "nghia": "Các nhà vật lý giảng rằng, sự vận động của vật chất là có quy luật, sự biến đổi của toàn vũ trụ chúng ta cũng là có quy luật."
+        }
+      ]
+    },
+    {
+      "doan_so": 7,
+      "content": [
+        {
+          "cau_id": "b01p04-d07-001",
+          "hanzi": "  我們地球的運動，在這浩瀚的宇宙當中，在銀河系運轉當中，不可能是一帆風順的，",
+          "pinyin": "wǒ men dì qiú de yùn dòng zài zhè hào hàn de yǔ zhòu dāng zhōng zài yín hé xì yùn zhuǎn dāng zhōng bù kě néng shì yì fān fēng shùn de",
+          "yueyin": "(gủa) (mân) (ti`) (ch'i:ấu) (tơ) (duyn`) (tung`) (zai`) (trưa`) (hao`) (han`) (tơ) (ủy) (trâu`) (tang-) (trung-) (zai`) (yín) (hứa) (xi`) (duyn`) (troản) (tang-) (trung-) (pu`) (khửa) (nấng) (shi*`) (y`) (fan-) (fâng-) (shuân`) (tơ)",
+          "nghia": "Sự vận động của Trái Đất chúng ta, trong vũ trụ bao la này, trong hệ Ngân Hà đang vận chuyển này, không thể lúc nào cũng thuận buồm xuôi gió;"
+        },
+        {
+          "cau_id": "b01p04-d07-002",
+          "hanzi": "很可能就碰到哪個星球上，或發生了其它問題，造成了很大的災難。",
+          "pinyin": "hěn kě néng jiù pèng dào nǎ gè xīng qiú shàng huò fā shēng le qí tā wèn tí zào chéng le hěn dà de zāi nàn",
+          "yueyin": "(hẩn) (khửa) (nấng) (chi:âu`) (p'âng`) (tao`) (nả) (cưa`) (xing-) (ch'i:ấu) (shang`) (hua`) (fa-) (shâng-) (lơ) (ch'í) (tha-) (guân`) (thí) (zao`) (tr'ấng) (lơ) (hẩn) (ta`) (tơ) (zai-) (nan`)",
+          "nghia": "rất có thể nó va phải một tinh cầu nào đó, hoặc một vấn đề nào đó nảy sinh, [và thế là] tạo thành một tai nạn rất lớn."
+        },
+        {
+          "cau_id": "b01p04-d07-003",
+          "hanzi": "站在我們功能的角度上去看，就是那麼安排的。",
+          "pinyin": "zhàn zài wǒ men gōng néng de jiǎo dù shàng qù kàn jiù shì nà me ān pái de",
+          "yueyin": "(tran`) (zai`) (gủa) (mân) (cung-) (nấng) (tơ) (chi:ảo) (tu`) (shang`) (ch'uy`) (khan`) (chi:âu`) (shi*`) (na`) (mơ) (an-) (p'ái) (tơ)",
+          "nghia": "Đứng từ góc độ của công năng chúng tôi mà xét, thì chính là đã được an bài như vậy."
+        },
+        {
+          "cau_id": "b01p04-d07-004",
+          "hanzi": "有一次我仔細的查了一查，發現人類有八十一次完全處於毀滅狀態，",
+          "pinyin": "yǒu yí cì wǒ zǐ xì de chá le yi chá fā xiàn rén lèi yǒu bā shí yī cì wán quán chǔ yú huǐ miè zhuàng tài",
+          "yueyin": "(yẩu) (ý) (s'ư`) (gủa) (zử) (xi`) (tơ) (tr'á) (lơ) (y) (tr'á) (fa-) (xi:en`) (rấn) (lây`) (yẩu) (pa-) (shí*) (y-) (s'ư`) (goán) (ch'oán) (tr'ủ) (úy) (huẩy) (mi:ê`) (troang`) (thai`)",
+          "nghia": "Tôi đã một lần khảo sát rất kỹ lưỡng, phát hiện rằng nhân loại đã có 81 lần [rơi vào] trạng thái huỷ diệt hoàn toàn;"
+        },
+        {
+          "cau_id": "b01p04-d07-005",
+          "hanzi": "只有少數人活了下來，遺留下原來的一點史前文明，進入了下一個時期，過著原始生活。",
+          "pinyin": "zhǐ yǒu shǎo shù rén huó le xià lái yí liú xià yuán lái de yì diǎn shǐ qián wén míng jìn rù le xià yí gè shí qī guò zhe yuán shǐ shēng huó",
+          "yueyin": "(trỉ*) (yẩu) (shảo) (shu`) (rấn) (húa) (lơ) (xi:a`) (lái) (ý) (li:ấu) (xi:a`) (doán) (lái) (tơ) (y`) (ti:ẻn) (shỉ*) (ch'i:én) (guấn) (míng) (chin`) (ru`) (lơ) (xi:a`) (ý) (cưa`) (shí*) (ch'i-) (cua`) (trơ) (doán) (shỉ*) (shâng-) (húa)",
+          "nghia": "chỉ có một ít người sống sót; lưu lại theo một chút văn hoá tiền sử vốn có từ đầu, [họ] tiến vào một thời kỳ [mới], sống cuộc sống nguyên thuỷ."
+        },
+        {
+          "cau_id": "b01p04-d07-006",
+          "hanzi": "人類繁衍的多了，最後又出現了文明。",
+          "pinyin": "rén lèi fán yǎn de duō le zuì hòu yòu chū xiàn le wén míng",
+          "yueyin": "(rấn) (lây`) (fán) (yẻn) (tơ) (tua-) (lơ) (zuây`) (hâu`) (yâu`) (tr'u-) (xi:en`) (lơ) (guấn) (míng)",
+          "nghia": "Nhân loại sinh sôi đông lên rồi cuối cùng xuất hiện nền văn minh."
+        },
+        {
+          "cau_id": "b01p04-d07-007",
+          "hanzi": "經過八十一次這樣周期的變化，我這還是沒查到頭。",
+          "pinyin": "jīng guò bā shí yī cì zhè yàng zhōu qī de biàn huà wǒ zhè hái shì méi chá dào tóu",
+          "yueyin": "(ching-) (cua`) (pa-) (shí*) (y-) (s'ư`) (trưa`) (yang`) (trâu-) (ch'i-) (tơ) (pi:en`) (hoa`) (gủa) (trưa`) (hái) (shi*`) (mấy) (tr'á) (tao`) (thấu)",
+          "nghia": "Trải qua 81 lần chu kỳ biến đổi như thế; tôi cũng chưa khảo sát được cho đến [tận thời điểm] ban đầu."
+        },
+        {
+          "cau_id": "b01p04-d07-008",
+          "hanzi": "中國人講天時、地利、人和。",
+          "pinyin": "zhōng guó rén jiǎng tiān shí dì lì rén hé",
+          "yueyin": "(trung-) (cúa) (rấn) (chi:ảng) (thi:en-) (shí*) (ti`) (li`) (rấn) (hứa)",
+          "nghia": "Người Trung Quốc giảng về thiên thời, địa lợi, nhân hoà."
+        },
+        {
+          "cau_id": "b01p04-d07-009",
+          "hanzi": "不同的天象變化，不同的天時，會給常人社會帶來不同的社會狀態。",
+          "pinyin": "bù tóng de tiān xiàng biàn huà bù tóng de tiān shí huì gěi cháng rén shè huì dài lái bù tóng de shè huì zhuàng tài",
+          "yueyin": "(pu`) (thúng) (tơ) (thi:en-) (xi:ang`) (pi:en`) (hoa`) (pu`) (thúng) (tơ) (thi:en-) (shí*) (huây`) (cẩy) (tr'áng) (rấn) (shưa`) (huây`) (tai`) (lái) (pu`) (thúng) (tơ) (shưa`) (huây`) (troang`) (thai`)",
+          "nghia": "Thiên tượng biến hoá khác nhau, thiên thời khác nhau, dẫn đến xã hội người thường có những trạng thái xã hội khác nhau."
+        },
+        {
+          "cau_id": "b01p04-d07-010",
+          "hanzi": "用物理學講物質運動是有規律的，宇宙的運動也是一樣。",
+          "pinyin": "yòng wù lǐ xué jiǎng wù zhì yùn dòng shì yǒu guī lǜ de yǔ zhòu de yùn dòng yě shì yí yàng",
+          "yueyin": "(yung`) (u`) (lỉ) (xuế) (chi:ảng) (u`) (tri*`) (duyn`) (tung`) (shi*`) (yẩu) (cuây-) (luy`) (tơ) (ủy) (trâu`) (tơ) (duyn`) (tung`) (yể) (shi*`) (ý) (yang`)",
+          "nghia": "Theo vật lý học giảng [thì] sự vận động của vật chất là có quy luật; sự vận động của vũ trụ cũng lại như thế."
+        }
+      ]
     }
   ]
 };

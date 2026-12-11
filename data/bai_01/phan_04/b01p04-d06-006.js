@@ -1,0 +1,32 @@
+/* Exported Rich Text & Table Data */
+(function() {
+  window.RENDER_PAYLOAD = {
+    cau_id: "b01p04-d06-006",
+    editorHtml: "<div style=\"margin-bottom: 12px; line-height: 1.5\">\n        <p>\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Nguyên Văn:</span> [(b01p04-d06-006)]<br>\n          <span id=\"matrixTableWrapper\"><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_0\">[(ran2)(hou4)]</td><td id=\"m_audio_1\">[(you4)(zou3)(xiang4)(hui3)(mie4)]</td><td id=\"m_audio_2\"></td><td id=\"m_audio_3\">[(zai4)(fan2)(yan3)(chu1)]</td><td id=\"m_audio_4\">[(xin1)(de)(ren2)(lei4)]</td><td id=\"m_audio_5\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_0\">(rán hâu`)</td><td id=\"m_yueyin_1\">(yâu`)(zẩu xi:ang`)(huẩy mi:ê`)</td><td id=\"m_yueyin_2\"></td><td id=\"m_yueyin_3\">(zai`)(fán yẻn)(tr'u-)</td><td id=\"m_yueyin_4\">(xin-)(tơ)(rấn lây`)</td><td id=\"m_yueyin_5\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_0\">然後</td><td id=\"m_hanzi_1\">又走向毀滅</td><td id=\"m_hanzi_2\">,</td><td id=\"m_hanzi_3\">再繁衍出</td><td id=\"m_hanzi_4\">新的人類</td><td id=\"m_hanzi_5\">,</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_0\">ránhòu</td><td id=\"m_pinyin_1\">yòu zǒuxiàng huǐmiè</td><td id=\"m_pinyin_2\"></td><td id=\"m_pinyin_3\">zài fányǎn chū</td><td id=\"m_pinyin_4\">xīn de rénlèi</td><td id=\"m_pinyin_5\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_0\">sau đó</td><td id=\"m_nghia_1\">lại đi đến hủy diệt</td><td id=\"m_nghia_2\"></td><td id=\"m_nghia_3\">lại sinh sôi ra</td><td id=\"m_nghia_4\">mới về nhân loại</td><td id=\"m_nghia_5\"></td></tr></tbody></table><br><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_6\">[(ta1)(jiu4)(shi4)]</td><td id=\"m_audio_7\">[(jing1)(guo4)]</td><td id=\"m_audio_8\">[(bu4)(tong2)(de)]</td><td id=\"m_audio_9\">[(zhe4)(yang4)(yi2)(ge4)(ge4)]</td><td id=\"m_audio_10\">[(zhou1)(qi1)(bian4)(hua4)(de)]</td><td id=\"m_audio_11\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_6\">(tha-)(chi:âu`)(shi*`)</td><td id=\"m_yueyin_7\">(ching- cua`)</td><td id=\"m_yueyin_8\">(pu` thúng)(tơ)</td><td id=\"m_yueyin_9\">(trưa` yang`)(ý)(cưa`)(cưa`)</td><td id=\"m_yueyin_10\">(trâu- ch'i-)(pi:en` hoa`)(tơ)</td><td id=\"m_yueyin_11\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_6\">它就是</td><td id=\"m_hanzi_7\">經過</td><td id=\"m_hanzi_8\">不同的</td><td id=\"m_hanzi_9\">這樣<font color=\"#ec4899\">一個個</font></td><td id=\"m_hanzi_10\"><font color=\"#a855f7\">周期</font>變化<font color=\"#3b82f6\">的</font></td><td id=\"m_hanzi_11\">。</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_6\">tā jiù shì</td><td id=\"m_pinyin_7\">jīngguò</td><td id=\"m_pinyin_8\">bùtóng de</td><td id=\"m_pinyin_9\">zhèyàng yí gè gè</td><td id=\"m_pinyin_10\">zhōuqī biànhuà de</td><td id=\"m_pinyin_11\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_6\">nó chính là</td><td id=\"m_nghia_7\">trải qua</td><td id=\"m_nghia_8\">khác nhau về</td><td id=\"m_nghia_9\">như thế<font color=\"#ec4899\"> từng cái</font></td><td id=\"m_nghia_10\"><font color=\"#a855f7\">chu kỳ</font> biến hóa (de)</td><td id=\"m_nghia_11\"></td></tr></tbody></table><br></span><span style=\"color: rgb(100, 116, 139); font-size: 10px; font-weight: bold;\">Tạm Dịch:</span></p><p><font color=\"#000000\"><b>sau đó lại đi đến hủy diệt, lại sinh sôi ra [mới về nhân loại],</b></font></p><p><font color=\"#000000\" style=\"font-weight: bold;\">nó chính là trải qua [khác nhau về như thế </font><font style=\"font-weight: bold;\" color=\"#ec4899\">từng cái</font><font color=\"#000000\" style=\"font-weight: bold;\">] chu kỳ biến hóa </font><font color=\"#3b82f6\" style=\"\"><i style=\"\">(de)</i></font><font color=\"#000000\" style=\"font-weight: bold;\">.</font></p>\n        <p style=\"margin-top: 5px;\">\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Bản dịch trong sách:</span><br>\n          <span style=\"font-size: 16px; font-weight: bold; color: #000000;\">Sau đó lại đi đến huỷ diệt, dần dần sinh sôi thành nhân loại mới;&nbsp;</span></p><p style=\"margin-top: 5px;\"><span style=\"font-size: 16px; font-weight: bold; color: #000000;\">nó đã trải qua những chu kỳ biến đổi như thế.</span>\n        </p>\n      </div>",
+    tableData: [{"hanzi":"然後","audio":"[(ran2)(hou4)]","pinyin":"ránhòu","yueyin":"(rán hâu`)","nghia":"sau đó"},{"hanzi":"又走向毀滅","audio":"[(you4)(zou3)(xiang4)(hui3)(mie4)]","pinyin":"yòu zǒuxiàng huǐmiè","yueyin":"(yâu`)(zẩu xi:ang`)(huẩy mi:ê`)","nghia":"lại đi đến hủy diệt"},{"hanzi":"再繁衍出","audio":"[(zai4)(fan2)(yan3)(chu1)]","pinyin":"zài fányǎn chū","yueyin":"(zai`)(fán yẻn)(tr'u-)","nghia":"lại sinh sôi ra"},{"hanzi":"新的人類","audio":"[(xin1)(de)(ren2)(lei4)]","pinyin":"xīn de rénlèi","yueyin":"(xin-)(tơ)(rấn lây`)","nghia":"mới về nhân loại"},{"hanzi":"它就是","audio":"[(ta1)(jiu4)(shi4)]","pinyin":"tā jiù shì","yueyin":"(tha-)(chi:âu`)(shi*`)","nghia":"nó chính là"},{"hanzi":"經過","audio":"[(jing1)(guo4)]","pinyin":"jīngguò","yueyin":"(ching- cua`)","nghia":"trải qua"},{"hanzi":"不同的","audio":"[(bu4)(tong2)(de)]","pinyin":"bùtóng de","yueyin":"(pu` thúng)(tơ)","nghia":"khác nhau về"},{"hanzi":"這樣一個個","audio":"[(zhe4)(yang4)(yi2)(ge4)(ge4)]","pinyin":"zhèyàng yí gè gè","yueyin":"(trưa` yang`)(ý)(cưa`)(cưa`)","nghia":"như thế từng cái"},{"hanzi":"周期變化的","audio":"[(zhou1)(qi1)(bian4)(hua4)(de)]","pinyin":"zhōuqī biànhuà de","yueyin":"(trâu- ch'i-)(pi:en` hoa`)(tơ)","nghia":"chu kỳ biến hóa (de)"}]
+  };
+
+  window.renderContent = function(targetEditorId, targetTableId) {
+    if (targetEditorId) {
+      var editorEl = document.getElementById(targetEditorId);
+      if (editorEl) editorEl.innerHTML = window.RENDER_PAYLOAD.editorHtml;
+    }
+    
+    if (targetTableId) {
+      var tableEl = document.getElementById(targetTableId);
+      if (tableEl) {
+        var html = '<table border="1" style="border-collapse: collapse; width: 100%;">';
+        html += '<thead><tr><th>Hanzi</th><th>Audio</th><th>Pinyin</th><th>Yueyin</th><th>Nghĩa</th></tr></thead><tbody>';
+        window.RENDER_PAYLOAD.tableData.forEach(function(item) {
+          html += '<tr><td>' + item.hanzi + '</td><td>' + item.audio + '</td><td>' + item.pinyin + '</td><td>' + item.yueyin + '</td><td>' + item.nghia + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        tableEl.innerHTML = html;
+      }
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", function() {
+    window.renderContent("rendered-editor", "rendered-table");
+  });
+})();

@@ -1,0 +1,32 @@
+/* Exported Rich Text & Table Data */
+(function() {
+  window.RENDER_PAYLOAD = {
+    cau_id: "b01p04-d07-005",
+    editorHtml: "<div style=\"margin-bottom: 12px; line-height: 1.5\">\n        <p>\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Nguyên Văn:</span> [(b01p04-d07-005)]<br>\n          <span id=\"matrixTableWrapper\"><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_0\">[(zhi3)(you3)(shao3)(shu4)(ren2)]</td><td id=\"m_audio_1\">[(huo2)(le)(xia4)(lai2)]</td><td id=\"m_audio_2\"></td><td id=\"m_audio_3\">[(yi2)(liu2)(xia4)]</td><td id=\"m_audio_4\">[(yuan2)(lai2)(de)(yi4)(dian3)]</td><td id=\"m_audio_5\">[(shi3)(qian2)(wen2)(ming2)]</td><td id=\"m_audio_6\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_0\">(trỉ* yẩu)(shảo shu`)(rấn)</td><td id=\"m_yueyin_1\">(húa)(lơ)(xi:a` lái)</td><td id=\"m_yueyin_2\"></td><td id=\"m_yueyin_3\">(ý li:ấu)(xi:a`)</td><td id=\"m_yueyin_4\">(doán lái)(tơ)(y` ti:ẻn)</td><td id=\"m_yueyin_5\">(shỉ* ch'i:én)(guấn míng)</td><td id=\"m_yueyin_6\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_0\">只有少數人</td><td id=\"m_hanzi_1\">活<font color=\"#3b82f6\">了</font><font color=\"#f97316\">下來</font></td><td id=\"m_hanzi_2\">,</td><td id=\"m_hanzi_3\">遺留下</td><td id=\"m_hanzi_4\">原來的一點</td><td id=\"m_hanzi_5\">史前文明</td><td id=\"m_hanzi_6\">,</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_0\">zhǐyǒu shǎoshù rén</td><td id=\"m_pinyin_1\">huó le xiàlái</td><td id=\"m_pinyin_2\"></td><td id=\"m_pinyin_3\">yíliú xià</td><td id=\"m_pinyin_4\">yuánlái de yìdiǎn</td><td id=\"m_pinyin_5\">shǐqián wénmíng</td><td id=\"m_pinyin_6\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_0\">chỉ có ít số người</td><td id=\"m_nghia_1\"><font color=\"#3b82f6\">đã </font>sống <font color=\"#f97316\">sót</font></td><td id=\"m_nghia_2\"></td><td id=\"m_nghia_3\">để lưu lại</td><td id=\"m_nghia_4\">nguyên lai về 1 chút</td><td id=\"m_nghia_5\">sử tiền văn minh</td><td id=\"m_nghia_6\"></td></tr></tbody></table><br><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_7\">[(jin4)(ru4)(le)]</td><td id=\"m_audio_8\">[(xia4)(yi2)(ge4)(shi2)(qi1)]</td><td id=\"m_audio_9\"></td><td id=\"m_audio_10\">[(guo4)(zhe)(yuan2)(shi3)(sheng1)(huo2)]</td><td id=\"m_audio_11\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_7\">(chin` ru`)(lơ)</td><td id=\"m_yueyin_8\">(xi:a`)(ý)(cưa`)(shí* ch'i-)</td><td id=\"m_yueyin_9\"></td><td id=\"m_yueyin_10\">(cua` trơ)(doán shỉ*)(shâng- húa)</td><td id=\"m_yueyin_11\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_7\">進入了</td><td id=\"m_hanzi_8\"><font color=\"#ec4899\">下</font>一個時期</td><td id=\"m_hanzi_9\">,</td><td id=\"m_hanzi_10\"><font color=\"#ec4899\">過著</font>原始<font color=\"#3b82f6\">生活</font></td><td id=\"m_hanzi_11\">。</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_7\">jìnrù le</td><td id=\"m_pinyin_8\">xià yí gè shíqī</td><td id=\"m_pinyin_9\"></td><td id=\"m_pinyin_10\">guòzhe yuánshǐ shēnghuó</td><td id=\"m_pinyin_11\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_7\">tiến nhập vào</td><td id=\"m_nghia_8\"><font color=\"#ec4899\">tiếp</font> một cái thời kỳ</td><td id=\"m_nghia_9\"></td><td id=\"m_nghia_10\"><font color=\"#ec4899\">trải qua</font> nguyên thủy <font color=\"#3b82f6\">cuộc sống</font></td><td id=\"m_nghia_11\"></td></tr></tbody></table><br></span><span style=\"color: rgb(100, 116, 139); font-size: 10px; font-weight: bold;\">Tạm Dịch:</span></p><p><font color=\"#000000\"><b>chỉ có ít số người đã sống sót, để lưu lại nguyên lai về 1 chút sử tiền văn minh,</b></font></p><p><font color=\"#000000\"><b>tiến nhập vào tiếp một cái thời kỳ, trải qua nguyên thủy cuộc sống.</b></font></p>\n        <p style=\"margin-top: 5px;\">\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Bản dịch trong sách:</span><br>\n          <span style=\"font-size: 16px; font-weight: bold; color: #000000;\">chỉ có một ít người sống sót; lưu lại theo một chút văn hoá tiền sử vốn có từ đầu,&nbsp;</span></p><p style=\"margin-top: 5px;\"><span style=\"font-size: 16px; font-weight: bold; color: #000000;\">[họ] tiến vào một thời kỳ [mới], sống cuộc sống nguyên thuỷ.</span>\n        </p>\n      </div>",
+    tableData: [{"hanzi":"只有少數人","audio":"[(zhi3)(you3)(shao3)(shu4)(ren2)]","pinyin":"zhǐyǒu shǎoshù rén","yueyin":"(trỉ* yẩu)(shảo shu`)(rấn)","nghia":"chỉ có ít số người"},{"hanzi":"活了下來","audio":"[(huo2)(le)(xia4)(lai2)]","pinyin":"huó le xiàlái","yueyin":"(húa)(lơ)(xi:a` lái)","nghia":"đã sống sót"},{"hanzi":"遺留下","audio":"[(yi2)(liu2)(xia4)]","pinyin":"yíliú xià","yueyin":"(ý li:ấu)(xi:a`)","nghia":"để lưu lại"},{"hanzi":"原來的一點","audio":"[(yuan2)(lai2)(de)(yi4)(dian3)]","pinyin":"yuánlái de yìdiǎn","yueyin":"(doán lái)(tơ)(y` ti:ẻn)","nghia":"nguyên lai về 1 chút"},{"hanzi":"史前文明","audio":"[(shi3)(qian2)(wen2)(ming2)]","pinyin":"shǐqián wénmíng","yueyin":"(shỉ* ch'i:én)(guấn míng)","nghia":"sử tiền văn minh"},{"hanzi":"進入了","audio":"[(jin4)(ru4)(le)]","pinyin":"jìnrù le","yueyin":"(chin` ru`)(lơ)","nghia":"tiến nhập vào"},{"hanzi":"下一個時期","audio":"[(xia4)(yi2)(ge4)(shi2)(qi1)]","pinyin":"xià yí gè shíqī","yueyin":"(xi:a`)(ý)(cưa`)(shí* ch'i-)","nghia":"tiếp một cái thời kỳ"},{"hanzi":"過著原始生活","audio":"[(guo4)(zhe)(yuan2)(shi3)(sheng1)(huo2)]","pinyin":"guòzhe yuánshǐ shēnghuó","yueyin":"(cua` trơ)(doán shỉ*)(shâng- húa)","nghia":"trải qua nguyên thủy cuộc sống"}]
+  };
+
+  window.renderContent = function(targetEditorId, targetTableId) {
+    if (targetEditorId) {
+      var editorEl = document.getElementById(targetEditorId);
+      if (editorEl) editorEl.innerHTML = window.RENDER_PAYLOAD.editorHtml;
+    }
+    
+    if (targetTableId) {
+      var tableEl = document.getElementById(targetTableId);
+      if (tableEl) {
+        var html = '<table border="1" style="border-collapse: collapse; width: 100%;">';
+        html += '<thead><tr><th>Hanzi</th><th>Audio</th><th>Pinyin</th><th>Yueyin</th><th>Nghĩa</th></tr></thead><tbody>';
+        window.RENDER_PAYLOAD.tableData.forEach(function(item) {
+          html += '<tr><td>' + item.hanzi + '</td><td>' + item.audio + '</td><td>' + item.pinyin + '</td><td>' + item.yueyin + '</td><td>' + item.nghia + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        tableEl.innerHTML = html;
+      }
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", function() {
+    window.renderContent("rendered-editor", "rendered-table");
+  });
+})();
