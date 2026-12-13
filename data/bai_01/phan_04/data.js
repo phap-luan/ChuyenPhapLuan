@@ -585,6 +585,149 @@ window.CURRENT_PHAN_DATA = {
           "nghia": "Theo vật lý học giảng [thì] sự vận động của vật chất là có quy luật; sự vận động của vũ trụ cũng lại như thế."
         }
       ]
+    },
+    {
+      "doan_so": 8,
+      "content": [
+        {
+          "cau_id": "b01p04-d08-001",
+          "hanzi": "  前面講的史前文化主要是告訴大家：氣功也不是我們今天人類發明出來的，",
+          "pinyin": "qián miàn jiǎng de shǐ qián wén huà zhǔ yào shì gào su dà jiā qì gōng yě bú shì wǒ men jīn tiān rén lèi fā míng chū lái de",
+          "yueyin": "(ch'i:én)(mi:en`)(chi:ảng)(tơ)(shỉ*)(ch'i:én)(guấn)(hoa`)(trủ)(yao`)(shi*`)(cao`)(su)(ta`)(chi:a-)(ch'i`)(cung-)(yể)(pú)(shi*`)(gủa)(mân)(chin-)(thi:en-)(rấn)(lây`)(fa-)(míng)(tr'u-)(lái)(tơ)",
+          "nghia": "[Vấn đề] văn hoá tiền sử giảng bên trên chủ yếu chỉ để nói với mọi người rằng: khí công cũng không phải là phát minh của nhân loại hôm nay,"
+        },
+        {
+          "cau_id": "b01p04-d08-002",
+          "hanzi": "也是經過相當久遠年代遺留下來的，也是一種史前文化。",
+          "pinyin": "yě shì jīng guò xiāng dāng jiǔ yuǎn nián dài yí liú xià lái de yě shì yì zhǒng shǐ qián wén huà",
+          "yueyin": "(yể)(shi*`)(ching-)(cua`)(xi:ang-)(tang-)(chi:ẩu)(doản)(ni:én)(tai`)(ý)(li:ấu)(xi:a`)(lái)(tơ)(yể)(shi*`)(y`)(trủng)(shỉ*)(ch'i:én)(guấn)(hoa`)",
+          "nghia": "[nó] cũng đã được lưu lại từ niên đại rất xa xưa, [nó] cũng là một thứ văn hoá tiền sử."
+        },
+        {
+          "cau_id": "b01p04-d08-003",
+          "hanzi": "在經書中我們也可以找到一些論述。",
+          "pinyin": "zài jīng shū zhōng wǒ men yě kě yǐ zhǎo dào yì xiē lùn shù",
+          "yueyin": "(zai`)(ching-)(shu-)(trung-)(gủa)(mân)(yể)(khửa)(ỷ)(trảo)(tao`)(y`)(xi:ê-)(luân`)(shu`)",
+          "nghia": "Trong kinh thư [Phật giáo] chúng ta cũng có thể tìm thấy luận thuật tương tự."
+        },
+        {
+          "cau_id": "b01p04-d08-004",
+          "hanzi": "釋迦牟尼當時講過，他在多少億劫之前就修成得道了。",
+          "pinyin": "shì jiā móu ní dāng shí jiǎng guo tā zài duō shao yì jié zhī qián jiù xiū chéng dé dào le",
+          "yueyin": "(shi*`)(chi:a-)(mấu)(ní)(tang-)(shí*)(chi:ảng)(cua)(tha-)(zai`)(tua-)(shao)(y`)(chi:ế)(tri*-)(ch'i:én)(chi:âu`)(xi:âu-)(tr'ấng)(tứa)(tao`)(lơ)",
+          "nghia": "Thích Ca Mâu Ni đương thời có giảng rằng, Ông đã tu thành đắc Đạo từ hàng ức kiếp về trước."
+        },
+        {
+          "cau_id": "b01p04-d08-005",
+          "hanzi": "一劫是多少年啊？",
+          "pinyin": "yì jié shì duō shao nián a",
+          "yueyin": "(y`)(chi:ế)(shi*`)(tua-)(shao)(ni:én)(a)",
+          "nghia": "Một kiếp là bao nhiêu năm?"
+        },
+        {
+          "cau_id": "b01p04-d08-006",
+          "hanzi": "一劫就是多少億年，這麼龐大的數字，簡直不可思議。",
+          "pinyin": "yì jié jiù shì duō shao yì nián zhè me páng dà de shù zì jiǎn zhí bù kě sī yì",
+          "yueyin": "(y`)(chi:ế)(chi:âu`)(shi*`)(tua-)(shao)(y`)(ni:én)(trưa`)(mơ)(p'áng)(ta`)(tơ)(shu`)(zư`*)(chi:ẻn)(trí*)(pu`)(khửa)(sư-)(y`)",
+          "nghia": "Một kiếp là bao nhiêu ức năm, đó là con số rất lớn, quả là không thể nghĩ bàn."
+        },
+        {
+          "cau_id": "b01p04-d08-007",
+          "hanzi": "如果是真的話，這不和人類的歷史、整個地球的變化相吻合了嗎？",
+          "pinyin": "rú guǒ shì zhēn de huà zhè bù hé rén lèi de lì shǐ zhěng gè dì qiú de biàn huà xiāng wěn hé le ma",
+          "yueyin": "(rú)(của)(shi*`)(trân-)(tơ)(hoa`)(trưa`)(pu`)(hứa)(rấn)(lây`)(tơ)(li`)(shỉ*)(trẩng)(cưa`)(ti`)(ch'i:ấu)(tơ)(pi:en`)(hoa`)(xi:ang-)(guẩn)(hứa)(lơ)(ma)",
+          "nghia": "Nếu đó là lời chân thật, chẳng phải nó tương hợp với lịch sử nhân loại, và sự biến đổi của toàn Trái Đất hay sao?"
+        },
+        {
+          "cau_id": "b01p04-d08-008",
+          "hanzi": "而且釋迦牟尼還講過，在他前面還有原始六佛存在，",
+          "pinyin": "ér qiě shì jiā móu ní hái jiǎng guo zài tā qián miàn hái yǒu yuán shǐ liù fó cún zài",
+          "yueyin": "(ớ)(ch'i:ể)(shi*`)(chi:a-)(mấu)(ní)(hái)(chi:ảng)(cua)(zai`)(tha-)(ch'i:én)(mi:en`)(hái)(yẩu)(doán)(shỉ*)(li:âu`)(fúa)(s'uấn)(zai`)",
+          "nghia": "Ngoài ra Thích Ca Mâu Ni còn giảng rằng, trước Ông có sáu vị Phật nguyên thuỷ tồn tại,"
+        },
+        {
+          "cau_id": "b01p04-d08-009",
+          "hanzi": "他還有師父等等，都是多少億劫之前修煉得道的。",
+          "pinyin": "tā hái yǒu shī fu děng děng dōu shì duō shao yì jié zhī qián xiū liàn dé dào de",
+          "yueyin": "(tha-)(hái)(yẩu)(shi*-)(fu)(tẩng)(tẩng)(tâu-)(shi*`)(tua-)(shao)(y`)(chi:ế)(tri*-)(ch'i:én)(xi:âu-)(li:en`)(tứa)(tao`)(tơ)",
+          "nghia": "Ông cũng lại có sư phụ, v.v. tất cả đã từng tu luyện đắc Đạo từ hằng bao nhiêu ức kiếp."
+        },
+        {
+          "cau_id": "b01p04-d08-010",
+          "hanzi": "如果這些事情都是真的話，那麼我們今天在社會上所傳的那些真正的正統功法、真傳功法，",
+          "pinyin": "rú guǒ zhè xiē shì qing dōu shì zhēn de huà nà me wǒ men jīn tiān zài shè huì shàng suǒ chuán de nà xiē zhēn zhèng de zhèng tǒng gōng fǎ zhēn chuán gōng fǎ",
+          "yueyin": "(rú)(của)(trưa`)(xi:ê-)(shi*`)(ch'ing)(tâu-)(shi*`)(trân-)(tơ)(hoa`)(na`)(mơ)(gủa)(mân)(chin-)(thi:en-)(zai`)(shưa`)(huây`)(shang`)(sủa)(tr'oán)(tơ)(na`)(xi:ê-)(trân-)(trâng`)(tơ)(trâng`)(thủng)(cung-)(fả)(trân-)(tr'oán)(cung-)(fả)",
+          "nghia": "Nếu những sự tình này chính là lời chân thật, vậy trong những công pháp chính thống, công pháp chân truyền chân chính đang truyền ngoài xã hội chúng ta hôm nay,"
+        },
+        {
+          "cau_id": "b01p04-d08-011",
+          "hanzi": "是不是就有這樣的修煉方法？",
+          "pinyin": "shì bú shì jiù yǒu zhè yàng de xiū liàn fāng fǎ",
+          "yueyin": "(shi*`)(pú)(shi*`)(chi:âu`)(yẩu)(trưa`)(yang`)(tơ)(xi:âu-)(li:en`)(fang-)(fả)",
+          "nghia": "hỏi có phương pháp tu luyện như thế hay không?"
+        },
+        {
+          "cau_id": "b01p04-d08-012",
+          "hanzi": "要叫我回答，當然是肯定的，可是不多見。",
+          "pinyin": "yào jiào wǒ huí dá dāng rán shì kěn dìng de kě shì bù duō jiàn",
+          "yueyin": "(yao`)(chi:ao`)(gủa)(huấy)(tá)(tang-)(rán)(shi*`)(khẩn)(ting`)(tơ)(khửa)(shi*`)(pu`)(tua-)(chi:en`)",
+          "nghia": "Nếu yêu cầu tôi trả lời, [thì] đương nhiên là có, [nhưng] chẳng thể gặp nhiều."
+        },
+        {
+          "cau_id": "b01p04-d08-013",
+          "hanzi": "現在假氣功、偽氣功、帶有附體的那種人，亂編一些東西騙人，",
+          "pinyin": "xiàn zài jiǎ qì gōng wěi qì gōng dài yǒu fù tǐ de nà zhǒng rén luàn biān yì xiē dōng xi piàn rén",
+          "yueyin": "(xi:en`)(zai`)(chi:ả)(ch'i`)(cung-)(guẩy)(ch'i`)(cung-)(tai`)(yẩu)(fu`)(thỉ)(tơ)(na`)(trủng)(rấn)(loan`)(pi:en-)(y`)(xi:ê-)(tung-)(xi)(p'i:en`)(rấn)",
+          "nghia": "Hiện nay giả khí công, nguỵ khí công, cho đến những loại người có mang theo phụ thể, tất cả đã loạn tạo những thứ để lừa người;"
+        },
+        {
+          "cau_id": "b01p04-d08-014",
+          "hanzi": "超過真正的氣功許多倍，真假難辨。",
+          "pinyin": "chāo guò zhēn zhèng de qì gōng xǔ duō bèi zhēn jiǎ nán biàn",
+          "yueyin": "(tr'ao-)(cua`)(trân-)(trâng`)(tơ)(ch'i`)(cung-)(xủy)(tua-)(pây`)(trân-)(chi:ả)(nán)(pi:en`)",
+          "nghia": "[số ấy] vượt xa khí công chân chính gấp bội; thật giả khó mà phân biệt được."
+        },
+        {
+          "cau_id": "b01p04-d08-015",
+          "hanzi": "真正的氣功不太容易辨別，也不太容易找到的。",
+          "pinyin": "zhēn zhèng de qì gōng bú tài róng yì biàn bié yě bú tài róng yì zhǎo dào de",
+          "yueyin": "(trân-)(trâng`)(tơ)(ch'i`)(cung-)(pú)(thai`)(rúng)(y`)(pi:en`)(pi:ế)(yể)(pú)(thai`)(rúng)(y`)(trảo)(tao`)(tơ)",
+          "nghia": "Khí công chân chính không dễ phân biệt được, cũng không dễ mà tìm được đâu."
+        }
+      ]
+    },
+    {
+      "doan_so": 9,
+      "content": [
+        {
+          "cau_id": "b01p04-d09-001",
+          "hanzi": "  其實不只是氣功是久遠年代留下來的，",
+          "pinyin": "qí shí bù zhǐ shì qì gōng shì jiǔ yuǎn nián dài liú xià lái de",
+          "yueyin": "(ch'í)(shí*)(pu`)(trỉ*)(shi*`)(ch'i`)(cung-)(shi*`)(chi:ẩu)(doản)(ni:én)(tai`)(li:ấu)(xi:a`)(lái)(tơ)",
+          "nghia": "Thực ra không chỉ khí công là được lưu lại từ niên đại xa xưa;"
+        },
+        {
+          "cau_id": "b01p04-d09-002",
+          "hanzi": "太極、河圖、洛書、周易、八卦等等，都是史前遺留下來的。",
+          "pinyin": "tài jí hé tú luò shū zhōu yì bā guà děng děng dōu shì shǐ qián yí liú xià lái de",
+          "yueyin": "(thai`)(chí)(hứa)(thú)(lua`)(shu-)(trâu-)(y`)(pa-)(coa`)(tẩng)(tẩng)(tâu-)(shi*`)(shỉ*)(ch'i:én)(ý)(li:ấu)(xi:a`)(lái)(tơ)",
+          "nghia": "[mà] Thái Cực, Hà Đồ, Lạc Thư, Chu Dịch, Bát Quái, v.v. đều là [những thứ] di lưu từ tiền sử."
+        },
+        {
+          "cau_id": "b01p04-d09-003",
+          "hanzi": "所以我們今天站在常人的角度去研究它，去認識它，怎麼也研究不明白的。",
+          "pinyin": "suǒ yǐ wǒ men jīn tiān zhàn zài cháng rén de jiǎo dù qù yán jiū tā qù rèn shi tā zěn me yě yán jiū bu míng bai de",
+          "yueyin": "(sủa)(ỷ)(gủa)(mân)(chin-)(thi:en-)(tran`)(zai`)(tr'áng)(rấn)(tơ)(chi:ảo)(tu`)(ch'uy`)(yén)(chi:âu-)(tha-)(ch'uy`)(rân`)(shi*)(tha-)(zẩn)(mơ)(yể)(yén)(chi:âu-)(pu)(míng)(pai)(tơ)",
+          "nghia": "Vậy nên chúng ta hôm nay đứng tại góc độ người thường mà nghiên cứu chúng, nhận thức chúng, [thì] chẳng nghiên cứu được gì sáng tỏ."
+        },
+        {
+          "cau_id": "b01p04-d09-004",
+          "hanzi": "站在常人這個層次、這個角度、這個思想境界中，理解不了真正的東西。",
+          "pinyin": "zhàn zài cháng rén zhè ge céng cì zhè ge jiǎo dù zhè ge sī xiǎng jìng jiè zhōng lǐ jiě bu liǎo zhēn zhèng de dōng xi",
+          "yueyin": "(tran`)(zai`)(tr'áng)(rấn)(trưa`)(cưa)(s'ấng)(s'ư`)(trưa`)(cưa)(chi:ảo)(tu`)(trưa`)(cưa)(sư-)(xi:ảng)(ching`)(chi:ê`)(trung-)(lỉ)(chi:ể)(pu)(li:ảo)(trân-)(trâng`)(tơ)(tung-)(xi)",
+          "nghia": "Đứng tại tầng, từ góc độ, trong cảnh giới tư tưởng của người thường, [thì] lý giải không được những điều chân chính [trong ấy]."
+        }
+      ]
     }
   ]
 };
