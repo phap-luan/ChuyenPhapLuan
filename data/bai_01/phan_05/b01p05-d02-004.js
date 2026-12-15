@@ -1,0 +1,32 @@
+/* Exported Rich Text & Table Data */
+(function() {
+  window.RENDER_PAYLOAD = {
+    cau_id: "b01p05-d02-004",
+    editorHtml: "<div style=\"margin-bottom: 12px; line-height: 1.5\">\n        <p>\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Nguyên Văn:</span> [(b01p05-d02-004)]<br>\n          <span id=\"matrixTableWrapper\"><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_0\">[(neng2)(kan4)(dao4)]</td><td id=\"m_audio_1\">[(yu3)(zhou4)(ge4)(ge4)(kong1)(jian1)]</td><td id=\"m_audio_2\">[(de)(zhen1)(zheng4)(de)(li3)]</td><td id=\"m_audio_3\"></td><td id=\"m_audio_4\">[(kan4)(dao4)(yu3)(zhou4)(de)(zhen1)(xiang4)]</td><td id=\"m_audio_5\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_0\">(nấng)(khan` tao`)</td><td id=\"m_yueyin_1\">(ủy trâu`)(cưa` cưa`)(khung- chi:en-)</td><td id=\"m_yueyin_2\">(tơ)(trân- trâng`)(tơ)(lỉ)</td><td id=\"m_yueyin_3\"></td><td id=\"m_yueyin_4\">(khan` tao`)(ủy trâu`)(tơ)(trân- xi:ang`)</td><td id=\"m_yueyin_5\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_0\">能<font color=\"#ec4899\">看到</font></td><td id=\"m_hanzi_1\">宇宙各個空間</td><td id=\"m_hanzi_2\"><font color=\"#f97316\">的</font><font color=\"#ec4899\">真正的理</font></td><td id=\"m_hanzi_3\">,</td><td id=\"m_hanzi_4\">看到宇宙的真相</td><td id=\"m_hanzi_5\">;</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_0\">néng kàndào</td><td id=\"m_pinyin_1\">yǔzhòu gègè kōngjiān</td><td id=\"m_pinyin_2\">de zhēnzhèng de lǐ</td><td id=\"m_pinyin_3\"></td><td id=\"m_pinyin_4\">kàndào yǔzhòu de zhēnxiàng</td><td id=\"m_pinyin_5\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_0\">có thể <font color=\"#ec4899\">thấy được</font></td><td id=\"m_nghia_1\">vũ trụ các cái không gian</td><td id=\"m_nghia_2\"><font color=\"#f97316\">về</font> chân chính-Lý</td><td id=\"m_nghia_3\"></td><td id=\"m_nghia_4\">thấy được vũ trụ-chân tướng</td><td id=\"m_nghia_5\"></td></tr></tbody></table><br><table class=\"matrix-table\"><tbody><tr class=\"row-audio\"><td id=\"m_audio_6\">[(kan4)(dao4)]</td><td id=\"m_audio_7\">[(chang2)(ren2)(kan4)(bu)(dao4)]</td><td id=\"m_audio_8\">[(de)(shi4)(qing)]</td><td id=\"m_audio_9\"></td></tr><tr class=\"row-yueyin\"><td id=\"m_yueyin_6\">(khan` tao`)</td><td id=\"m_yueyin_7\">(tr'áng rấn)(khan`)(pu)(tao`)</td><td id=\"m_yueyin_8\">(tơ)(shi*` ch'ing)</td><td id=\"m_yueyin_9\"></td></tr><tr class=\"row-hanzi\"><td id=\"m_hanzi_6\"><font color=\"#ec4899\">看到</font></td><td id=\"m_hanzi_7\">常人看不到</td><td id=\"m_hanzi_8\"><font color=\"#f97316\">的</font><font color=\"#ec4899\">事情</font></td><td id=\"m_hanzi_9\">。</td></tr><tr class=\"row-pinyin\"><td id=\"m_pinyin_6\">kàndào</td><td id=\"m_pinyin_7\">chángrén kàn bu dào</td><td id=\"m_pinyin_8\">de shìqing</td><td id=\"m_pinyin_9\"></td></tr><tr class=\"row-nghia\"><td id=\"m_nghia_6\"><font color=\"#ec4899\">thấy được</font></td><td id=\"m_nghia_7\">(cái) người thường thấy không được</td><td id=\"m_nghia_8\">về <font color=\"#ec4899\">(những) sự tình</font></td><td id=\"m_nghia_9\"></td></tr></tbody></table><br></span><span style=\"color: rgb(100, 116, 139); font-size: 10px; font-weight: bold;\">Tạm Dịch:</span></p><p><b style=\"\"><font color=\"#000000\">có thể </font><font color=\"#ec4899\">thấy được</font><font color=\"#000000\">&nbsp;vũ trụ các cái không gian&nbsp;</font><font color=\"#f97316\">về</font><font color=\"#000000\"> </font><font color=\"#ec4899\">chân chính-Lý</font><font color=\"#000000\">, thấy được [vũ trụ-chân tướng];</font></b></p><p><b style=\"\"><font color=\"#ec4899\">thấy được</font><font color=\"#000000\"> </font><font color=\"#64748b\"><i>(cái)</i></font><font color=\"#000000\">&nbsp;người thường thấy không được&nbsp;</font><font color=\"#f97316\">về</font><font color=\"#000000\"> </font><font color=\"#ec4899\">(những) sự tình</font><font color=\"#000000\">.</font></b></p>\n        <p style=\"margin-top: 5px;\">\n          <span style=\"font-size: 10px; font-weight: bold; color: #64748b;\"> Bản dịch trong sách:</span><br>\n          <span style=\"font-size: 16px; font-weight: bold; color: #000000;\">có thể thấy được [Pháp] lý chân chính của các không gian vũ trụ; thấy chân tướng của vũ trụ;&nbsp;</span></p><p style=\"margin-top: 5px;\"><span style=\"font-size: 16px; font-weight: bold; color: #000000;\">thấy những điều người thường không thấy.</span>\n        </p>\n      </div>",
+    tableData: [{"hanzi":"能看到","audio":"[(neng2)(kan4)(dao4)]","pinyin":"néng kàndào","yueyin":"(nấng)(khan` tao`)","nghia":"có thể thấy được"},{"hanzi":"宇宙各個空間","audio":"[(yu3)(zhou4)(ge4)(ge4)(kong1)(jian1)]","pinyin":"yǔzhòu gègè kōngjiān","yueyin":"(ủy trâu`)(cưa` cưa`)(khung- chi:en-)","nghia":"vũ trụ các cái không gian"},{"hanzi":"的真正的理","audio":"[(de)(zhen1)(zheng4)(de)(li3)]","pinyin":"de zhēnzhèng de lǐ","yueyin":"(tơ)(trân- trâng`)(tơ)(lỉ)","nghia":"về chân chính-Lý"},{"hanzi":"看到宇宙的真相","audio":"[(kan4)(dao4)(yu3)(zhou4)(de)(zhen1)(xiang4)]","pinyin":"kàndào yǔzhòu de zhēnxiàng","yueyin":"(khan` tao`)(ủy trâu`)(tơ)(trân- xi:ang`)","nghia":"thấy được vũ trụ-chân tướng"},{"hanzi":"看到","audio":"[(kan4)(dao4)]","pinyin":"kàndào","yueyin":"(khan` tao`)","nghia":"thấy được"},{"hanzi":"常人看不到","audio":"[(chang2)(ren2)(kan4)(bu)(dao4)]","pinyin":"chángrén kàn bu dào","yueyin":"(tr'áng rấn)(khan`)(pu)(tao`)","nghia":"(cái) người thường thấy không được"},{"hanzi":"的事情","audio":"[(de)(shi4)(qing)]","pinyin":"de shìqing","yueyin":"(tơ)(shi*` ch'ing)","nghia":"về (những) sự tình"}]
+  };
+
+  window.renderContent = function(targetEditorId, targetTableId) {
+    if (targetEditorId) {
+      var editorEl = document.getElementById(targetEditorId);
+      if (editorEl) editorEl.innerHTML = window.RENDER_PAYLOAD.editorHtml;
+    }
+    
+    if (targetTableId) {
+      var tableEl = document.getElementById(targetTableId);
+      if (tableEl) {
+        var html = '<table border="1" style="border-collapse: collapse; width: 100%;">';
+        html += '<thead><tr><th>Hanzi</th><th>Audio</th><th>Pinyin</th><th>Yueyin</th><th>Nghĩa</th></tr></thead><tbody>';
+        window.RENDER_PAYLOAD.tableData.forEach(function(item) {
+          html += '<tr><td>' + item.hanzi + '</td><td>' + item.audio + '</td><td>' + item.pinyin + '</td><td>' + item.yueyin + '</td><td>' + item.nghia + '</td></tr>';
+        });
+        html += '</tbody></table>';
+        tableEl.innerHTML = html;
+      }
+    }
+  };
+
+  document.addEventListener("DOMContentLoaded", function() {
+    window.renderContent("rendered-editor", "rendered-table");
+  });
+})();
